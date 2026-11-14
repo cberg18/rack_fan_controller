@@ -1,0 +1,9 @@
+{
+ "format": "pcbpa",
+ "version": 2,
+ "app": "PCBPA 1.0.7",
+ "contains": [
+  "schematic",
+  "board"
+ ]
+}
