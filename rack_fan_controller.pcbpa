@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<pcbpa version="2" app="PCBPA 1.1.8">
+<pcbpa version="2" app="PCBPA 1.1.10">
 <library>
 <library-store>
 <item id="symbol:kicad:PWR_FLAG"><symbol name="PWR_FLAG">
@@ -1187,8 +1187,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <pad name="30" x="12.7" y="2.54" drill="1" diameter="1.7"/>
 <pad name="31" x="12.7" y="5.08" drill="1" diameter="1.7"/>
 <pad name="32" x="12.7" y="7.62" drill="1" diameter="1.7"/>
-<pad name="33" x="12.7" y="10.16" drill="1" diameter="1.7"/>
-<pad name="34" x="12.7" y="12.7" drill="1" diameter="1.7"/>
+<pad name="33" x="12.7" y="10.16" drill="1" diameter="1.6"/>
+<pad name="34" x="12.7" y="12.7" drill="1" diameter="1.6"/>
 <pad name="35" x="12.7" y="15.24" drill="1" diameter="1.7"/>
 <pad name="36" x="12.7" y="17.78" drill="1" diameter="1.7"/>
 <pad name="37" x="12.7" y="20.32" drill="1" diameter="1.7"/>
@@ -1632,14 +1632,39 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <text x="-5.08" y="-13.2" size="1.778" layer="96" ratio="10" align="top-left">&gt;VALUE</text>
 </symbol>
 </item>
-<item id="package:pcbpa-starter:TERMINAL-5.08-2"><package name="TERMINAL-5.08-2"><description>Screw terminal block, 2 positions, 5.08 mm</description><pad name="1" x="-2.54" y="0" drill="1.3" diameter="2.5" shape="square"/>
+<item id="symbol:pcbpa-starter:R"><symbol name="R">
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" rot="R180"/>
+<wire x1="-2.54" y1="0" x2="-2.116667" y2="0.889" width="0.254" layer="94"/>
+<wire x1="-2.116667" y1="0.889" x2="-1.27" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="-1.27" y1="-0.889" x2="-0.423333" y2="0.889" width="0.254" layer="94"/>
+<wire x1="-0.423333" y1="0.889" x2="0.423333" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="0.423333" y1="-0.889" x2="1.27" y2="0.889" width="0.254" layer="94"/>
+<wire x1="1.27" y1="0.889" x2="2.116667" y2="-0.889" width="0.254" layer="94"/>
+<wire x1="2.116667" y1="-0.889" x2="2.54" y2="0" width="0.254" layer="94"/>
+<text x="-2.54" y="1.524" size="1.778" layer="95" ratio="10" align="bottom-left">&gt;NAME</text>
+<text x="-2.54" y="-1.524" size="1.778" layer="96" ratio="10" align="top-left">&gt;VALUE</text>
+</symbol>
+</item>
+<item id="symbol:pcbpa-starter:C"><symbol name="C">
+<pin name="1" x="-5.08" y="0" visible="off" length="short" direction="pas"/>
+<pin name="2" x="5.08" y="0" visible="off" length="short" direction="pas" rot="R180"/>
+<rectangle x1="-0.762" y1="-1.778" x2="-0.254" y2="1.778" layer="94"/>
+<rectangle x1="0.254" y1="-1.778" x2="0.762" y2="1.778" layer="94"/>
+<wire x1="-2.54" y1="0" x2="-0.762" y2="0" width="0.1524" layer="94"/>
+<wire x1="0.762" y1="0" x2="2.54" y2="0" width="0.1524" layer="94"/>
+<text x="-2.54" y="2.286" size="1.778" layer="95" ratio="10" align="bottom-left">&gt;NAME</text>
+<text x="-2.54" y="-2.286" size="1.778" layer="96" ratio="10" align="top-left">&gt;VALUE</text>
+</symbol>
+</item>
+<item id="package:pcbpa-starter:TERMINAL-5.08-2"><package name="TERMINAL-5.08-2"><description>Screw terminal block, 2 positions, 5.08 mm, through-hole (Phoenix MKDS 1,5 style: 1.3 mm holes, body 9.8 mm deep and half a pitch past each end pin)</description><pad name="1" x="-2.54" y="0" drill="1.3" diameter="2.5" shape="square"/>
 <pad name="2" x="2.54" y="0" drill="1.3" diameter="2.5"/>
-<wire x1="-5.08" y1="-3.8" x2="5.08" y2="-3.8" width="0.15" layer="21"/>
-<wire x1="5.08" y1="-3.8" x2="5.08" y2="3.8" width="0.15" layer="21"/>
-<wire x1="5.08" y1="3.8" x2="-5.08" y2="3.8" width="0.15" layer="21"/>
-<wire x1="-5.08" y1="3.8" x2="-5.08" y2="-3.8" width="0.15" layer="21"/>
-<text x="0" y="4.1" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
-<text x="0" y="-4.1" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+<wire x1="-5.08" y1="-4.9" x2="5.08" y2="-4.9" width="0.15" layer="21"/>
+<wire x1="5.08" y1="-4.9" x2="5.08" y2="4.9" width="0.15" layer="21"/>
+<wire x1="5.08" y1="4.9" x2="-5.08" y2="4.9" width="0.15" layer="21"/>
+<wire x1="-5.08" y1="4.9" x2="-5.08" y2="-4.9" width="0.15" layer="21"/>
+<text x="0" y="5.2" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-5.2" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
 </package>
 </item>
 <item id="package:pcbpa-starter:2X10"><package name="2X10"><description>Pin header, 2 x 10, 2.54 mm (odd pins bottom row)</description><pad name="1" x="-11.43" y="-1.27" drill="1" diameter="1.7" shape="square"/>
@@ -1670,7 +1695,97 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <text x="0" y="-2.84" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
 </package>
 </item>
-<item id="deviceset:pcbpa-starter:TERMINAL-2"><deviceset name="TERMINAL-2" prefix="J" uservalue="yes"><description>Screw terminal, 2 positions, 5.08 mm</description><gates>
+<item id="package:pcbpa-starter:0402"><package name="0402"><description>0402 (1005 metric) chip (resistor, capacitor, inductor, fuse, bead)</description><smd name="1" x="-0.48" y="0" dx="0.6" dy="0.65" layer="1"/>
+<smd name="2" x="0.48" y="0" dx="0.6" dy="0.65" layer="1"/>
+<wire x1="-0.5" y1="-0.25" x2="0.5" y2="-0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="-0.25" x2="0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="0.5" y1="0.25" x2="-0.5" y2="0.25" width="0.1" layer="51"/>
+<wire x1="-0.5" y1="0.25" x2="-0.5" y2="-0.25" width="0.1" layer="51"/>
+<text x="0" y="0.825" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-0.825" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:0603"><package name="0603"><description>0603 (1608 metric) chip (resistor, capacitor, inductor, fuse, bead)</description><smd name="1" x="-0.8" y="0" dx="0.9" dy="0.95" layer="1"/>
+<smd name="2" x="0.8" y="0" dx="0.9" dy="0.95" layer="1"/>
+<wire x1="-0.8" y1="-0.4" x2="0.8" y2="-0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="-0.4" x2="0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="0.8" y1="0.4" x2="-0.8" y2="0.4" width="0.1" layer="51"/>
+<wire x1="-0.8" y1="0.4" x2="-0.8" y2="-0.4" width="0.1" layer="51"/>
+<text x="0" y="0.975" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-0.975" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:0805"><package name="0805"><description>0805 (2012 metric) chip (resistor, capacitor, inductor, fuse, bead)</description><smd name="1" x="-0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<smd name="2" x="0.95" y="0" dx="1" dy="1.45" layer="1"/>
+<wire x1="-1" y1="-0.625" x2="1" y2="-0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="-0.625" x2="1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="1" y1="0.625" x2="-1" y2="0.625" width="0.1" layer="51"/>
+<wire x1="-1" y1="0.625" x2="-1" y2="-0.625" width="0.1" layer="51"/>
+<text x="0" y="1.225" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.225" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:1206"><package name="1206"><description>1206 (3216 metric) chip (resistor, capacitor, inductor, fuse, bead)</description><smd name="1" x="-1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<smd name="2" x="1.475" y="0" dx="1.15" dy="1.8" layer="1"/>
+<wire x1="-1.6" y1="-0.8" x2="1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-0.8" x2="1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="1.6" y1="0.8" x2="-1.6" y2="0.8" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="0.8" x2="-1.6" y2="-0.8" width="0.1" layer="51"/>
+<wire x1="-0.7" y1="1.1" x2="0.7" y2="1.1" width="0.15" layer="21"/>
+<wire x1="-0.7" y1="-1.1" x2="0.7" y2="-1.1" width="0.15" layer="21"/>
+<text x="0" y="1.4" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.4" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:1210"><package name="1210"><description>1210 (3225 metric) chip (resistor, capacitor, inductor, fuse, bead)</description><smd name="1" x="-1.475" y="0" dx="1.15" dy="2.7" layer="1"/>
+<smd name="2" x="1.475" y="0" dx="1.15" dy="2.7" layer="1"/>
+<wire x1="-1.6" y1="-1.25" x2="1.6" y2="-1.25" width="0.1" layer="51"/>
+<wire x1="1.6" y1="-1.25" x2="1.6" y2="1.25" width="0.1" layer="51"/>
+<wire x1="1.6" y1="1.25" x2="-1.6" y2="1.25" width="0.1" layer="51"/>
+<wire x1="-1.6" y1="1.25" x2="-1.6" y2="-1.25" width="0.1" layer="51"/>
+<wire x1="-0.7" y1="1.55" x2="0.7" y2="1.55" width="0.15" layer="21"/>
+<wire x1="-0.7" y1="-1.55" x2="0.7" y2="-1.55" width="0.15" layer="21"/>
+<text x="0" y="1.85" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.85" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:AXIAL-0.4"><package name="AXIAL-0.4"><description>Axial lead, 0.4 in (10.16 mm) pitch, 1/4 W resistor</description><pad name="1" x="-5.08" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="5.08" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.15" y1="-1.25" x2="3.15" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="3.15" y1="-1.25" x2="3.15" y2="1.25" width="0.15" layer="21"/>
+<wire x1="3.15" y1="1.25" x2="-3.15" y2="1.25" width="0.15" layer="21"/>
+<wire x1="-3.15" y1="1.25" x2="-3.15" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="-3.98" y1="0" x2="-3.15" y2="0" width="0.15" layer="21"/>
+<wire x1="3.15" y1="0" x2="3.98" y2="0" width="0.15" layer="21"/>
+<text x="0" y="1.75" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.75" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:C-2.54"><package name="C-2.54"><description>Ceramic capacitor, 2.54 mm pitch</description><pad name="1" x="-1.27" y="0" drill="0.8" diameter="1.4"/>
+<pad name="2" x="1.27" y="0" drill="0.8" diameter="1.4"/>
+<wire x1="-2" y1="-1.25" x2="2" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="2" y1="-1.25" x2="2" y2="1.25" width="0.15" layer="21"/>
+<wire x1="2" y1="1.25" x2="-2" y2="1.25" width="0.15" layer="21"/>
+<wire x1="-2" y1="1.25" x2="-2" y2="-1.25" width="0.15" layer="21"/>
+<wire x1="-0.27" y1="0" x2="-2" y2="0" width="0.15" layer="21"/>
+<wire x1="2" y1="0" x2="0.27" y2="0" width="0.15" layer="21"/>
+<text x="0" y="1.75" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.75" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="package:pcbpa-starter:C-5.08"><package name="C-5.08"><description>Ceramic / film capacitor, 5.08 mm pitch</description><pad name="1" x="-2.54" y="0" drill="0.8" diameter="1.6"/>
+<pad name="2" x="2.54" y="0" drill="0.8" diameter="1.6"/>
+<wire x1="-3.5" y1="-1.4" x2="3.5" y2="-1.4" width="0.15" layer="21"/>
+<wire x1="3.5" y1="-1.4" x2="3.5" y2="1.4" width="0.15" layer="21"/>
+<wire x1="3.5" y1="1.4" x2="-3.5" y2="1.4" width="0.15" layer="21"/>
+<wire x1="-3.5" y1="1.4" x2="-3.5" y2="-1.4" width="0.15" layer="21"/>
+<wire x1="-1.44" y1="0" x2="-3.5" y2="0" width="0.15" layer="21"/>
+<wire x1="3.5" y1="0" x2="1.44" y2="0" width="0.15" layer="21"/>
+<text x="0" y="1.9" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.9" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="deviceset:pcbpa-starter:TERMINAL-2"><deviceset name="TERMINAL-2" prefix="J" uservalue="yes"><description>Screw terminal block, 2 positions, 5.08 mm, through-hole (Phoenix MKDS 1,5 style)</description><gates>
 <gate name="G$1" symbol="CONN-2" x="0" y="0"/>
 </gates>
 <devices>
@@ -1715,6 +1830,137 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <connect gate="G$1" pin="18" pad="18"/>
 <connect gate="G$1" pin="19" pad="19"/>
 <connect gate="G$1" pin="20" pad="20"/>
+</connects>
+</device>
+</devices>
+</deviceset>
+</item>
+<item id="deviceset:pcbpa-starter:R"><deviceset name="R" prefix="R" uservalue="yes"><description>Resistor</description><gates>
+<gate name="G$1" symbol="R" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-0402" package="0402">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-0603" package="0603">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-0805" package="0805">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-1206" package="1206">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-1210" package="1210">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-AXIAL" package="AXIAL-0.4">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+</devices>
+</deviceset>
+</item>
+<item id="deviceset:pcbpa-starter:C"><deviceset name="C" prefix="C" uservalue="yes"><description>Capacitor (ceramic, film)</description><gates>
+<gate name="G$1" symbol="C" x="0" y="0"/>
+</gates>
+<devices>
+<device name="-0402" package="0402">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-0603" package="0603">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-0805" package="0805">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-1206" package="1206">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-1210" package="1210">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-2.54MM" package="C-2.54">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+</device>
+<device name="-5.08MM" package="C-5.08">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
 </connects>
 </device>
 </devices>
@@ -2214,6 +2460,106 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 </devices>
 </deviceset>
 </item>
+<item id="symbol:pcbpa-connectors:CONN-6"><symbol name="CONN-6">
+<pin name="1" x="-5.08" y="7.62" visible="pad" length="short" direction="pas"/>
+<wire x1="-1.27" y1="7.62" x2="0" y2="7.62" width="0.6" layer="94"/>
+<pin name="2" x="-5.08" y="5.08" visible="pad" length="short" direction="pas"/>
+<wire x1="-1.27" y1="5.08" x2="0" y2="5.08" width="0.6" layer="94"/>
+<pin name="3" x="-5.08" y="2.54" visible="pad" length="short" direction="pas"/>
+<wire x1="-1.27" y1="2.54" x2="0" y2="2.54" width="0.6" layer="94"/>
+<pin name="4" x="-5.08" y="0" visible="pad" length="short" direction="pas"/>
+<wire x1="-1.27" y1="0" x2="0" y2="0" width="0.6" layer="94"/>
+<pin name="5" x="-5.08" y="-2.54" visible="pad" length="short" direction="pas"/>
+<wire x1="-1.27" y1="-2.54" x2="0" y2="-2.54" width="0.6" layer="94"/>
+<pin name="6" x="-5.08" y="-5.08" visible="pad" length="short" direction="pas"/>
+<wire x1="-1.27" y1="-5.08" x2="0" y2="-5.08" width="0.6" layer="94"/>
+<wire x1="-2.54" y1="-7.62" x2="1.27" y2="-7.62" width="0.4064" layer="94"/>
+<wire x1="1.27" y1="-7.62" x2="1.27" y2="10.16" width="0.4064" layer="94"/>
+<wire x1="1.27" y1="10.16" x2="-2.54" y2="10.16" width="0.4064" layer="94"/>
+<wire x1="-2.54" y1="10.16" x2="-2.54" y2="-7.62" width="0.4064" layer="94"/>
+<text x="-2.54" y="10.66" size="1.778" layer="95" ratio="10">&gt;NAME</text>
+<text x="-2.54" y="-8.12" size="1.778" layer="96" ratio="10" align="top-left">&gt;VALUE</text>
+</symbol>
+</item>
+<item id="package:pcbpa-connectors:JSTXH-06"><package name="JSTXH-06"><description>JST XH, 2.5 mm, top entry (B6B-XH-A), 6 pins, through-hole. Check it against your part's datasheet.</description><pad name="1" x="-6.25" y="0" drill="1" diameter="1.7" shape="square"/>
+<pad name="2" x="-3.75" y="0" drill="1" diameter="1.7"/>
+<pad name="3" x="-1.25" y="0" drill="1" diameter="1.7"/>
+<pad name="4" x="1.25" y="0" drill="1" diameter="1.7"/>
+<pad name="5" x="3.75" y="0" drill="1" diameter="1.7"/>
+<pad name="6" x="6.25" y="0" drill="1" diameter="1.7"/>
+<wire x1="-8.7" y1="-3.4" x2="8.7" y2="-3.4" width="0.15" layer="21"/>
+<wire x1="8.7" y1="-3.4" x2="8.7" y2="2.35" width="0.15" layer="21"/>
+<wire x1="8.7" y1="2.35" x2="-8.7" y2="2.35" width="0.15" layer="21"/>
+<wire x1="-8.7" y1="2.35" x2="-8.7" y2="-3.4" width="0.15" layer="21"/>
+<wire x1="-6.25" y1="-3.7" x2="-6.65" y2="-4.34" width="0.15" layer="21"/>
+<wire x1="-6.65" y1="-4.34" x2="-5.85" y2="-4.34" width="0.15" layer="21"/>
+<wire x1="-5.85" y1="-4.34" x2="-6.25" y2="-3.7" width="0.15" layer="21"/>
+<text x="0" y="2.65" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-4.7" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="deviceset:pcbpa-connectors:JST-XH-06"><deviceset name="JST-XH-06" prefix="J" uservalue="yes"><description>JST XH, 2.5 mm, top entry (B6B-XH-A), 6 pins</description><gates>
+<gate name="G$1" symbol="CONN-6" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="JSTXH-06">
+<technologies>
+<technology name=""/>
+</technologies>
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+</connects>
+</device>
+</devices>
+</deviceset>
+</item>
+<item id="symbol:my-parts:BAT54S"><symbol name="BAT54S">
+<pin name="A" x="-7.62" y="0" length="short" direction="pas"/>
+<pin name="K" x="7.62" y="0" length="short" direction="pas" rot="R180"/>
+<pin name="COM" x="0" y="-10.16" length="short" direction="pas" rot="R90"/>
+<wire x1="-5.08" y1="-7.62" x2="5.08" y2="-7.62" width="0.4064" layer="94"/>
+<wire x1="5.08" y1="-7.62" x2="5.08" y2="2.54" width="0.4064" layer="94"/>
+<wire x1="5.08" y1="2.54" x2="-5.08" y2="2.54" width="0.4064" layer="94"/>
+<wire x1="-5.08" y1="2.54" x2="-5.08" y2="-7.62" width="0.4064" layer="94"/>
+<text x="-5.08" y="3.14" size="1.778" layer="95" ratio="10">&gt;NAME</text>
+<text x="-5.08" y="-13.36" size="1.778" layer="96" ratio="10" align="top-left">&gt;VALUE</text>
+</symbol>
+</item>
+<item id="package:my-parts:SOT-23"><package name="SOT-23"><description>SOT-23, 3 leads (TO-236)</description><smd name="1" x="-0.95" y="-1" dx="0.8" dy="1.1" layer="1"/>
+<smd name="2" x="0.95" y="-1" dx="0.8" dy="1.1" layer="1"/>
+<smd name="3" x="0" y="1" dx="0.8" dy="1.1" layer="1"/>
+<wire x1="-1.45" y1="-0.65" x2="1.45" y2="-0.65" width="0.1" layer="51"/>
+<wire x1="1.45" y1="-0.65" x2="1.45" y2="0.65" width="0.1" layer="51"/>
+<wire x1="1.45" y1="0.65" x2="-1.45" y2="0.65" width="0.1" layer="51"/>
+<wire x1="-1.45" y1="0.65" x2="-1.45" y2="-0.65" width="0.1" layer="51"/>
+<wire x1="-1.45" y1="0.25" x2="-1.45" y2="-0.25" width="0.15" layer="21"/>
+<wire x1="1.45" y1="0.25" x2="1.45" y2="-0.25" width="0.15" layer="21"/>
+<text x="0" y="1.85" size="1" layer="25" ratio="10" align="bottom-center">&gt;NAME</text>
+<text x="0" y="-1.85" size="1" layer="27" ratio="10" align="top-center">&gt;VALUE</text>
+</package>
+</item>
+<item id="deviceset:my-parts:BAT54S"><deviceset name="BAT54S" prefix="D" uservalue="yes"><description>30V 200mA Dual Schottky Barrier Diode in Series, SOT-23 (1=A, 2=K, 3=COM)</description><gates>
+<gate name="G$1" symbol="BAT54S" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="SOT-23">
+<connects>
+<connect gate="G$1" pin="A" pad="1"/>
+<connect gate="G$1" pin="K" pad="2"/>
+<connect gate="G$1" pin="COM" pad="3"/>
+</connects>
+<technologies>
+<technology name=""/>
+</technologies>
+</device>
+</devices>
+</deviceset>
+</item>
 </library-store>
 </library>
 <schematic>
@@ -2310,14 +2656,26 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <symbols>
 <use ref="symbol:pcbpa-starter:CONN-2"/>
 <use ref="symbol:pcbpa-starter:CONN-2X10"/>
+<use ref="symbol:pcbpa-starter:R"/>
+<use ref="symbol:pcbpa-starter:C"/>
 </symbols>
 <packages>
 <use ref="package:pcbpa-starter:TERMINAL-5.08-2"/>
 <use ref="package:pcbpa-starter:2X10"/>
+<use ref="package:pcbpa-starter:0402"/>
+<use ref="package:pcbpa-starter:0603"/>
+<use ref="package:pcbpa-starter:0805"/>
+<use ref="package:pcbpa-starter:1206"/>
+<use ref="package:pcbpa-starter:1210"/>
+<use ref="package:pcbpa-starter:AXIAL-0.4"/>
+<use ref="package:pcbpa-starter:C-2.54"/>
+<use ref="package:pcbpa-starter:C-5.08"/>
 </packages>
 <devicesets>
 <use ref="deviceset:pcbpa-starter:TERMINAL-2"/>
 <use ref="deviceset:pcbpa-starter:HEADER-2X10"/>
+<use ref="deviceset:pcbpa-starter:R"/>
+<use ref="deviceset:pcbpa-starter:C"/>
 </devicesets>
 </library>
 <library name="spare">
@@ -2382,6 +2740,28 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <use ref="deviceset::AO3407A"/>
 <use ref="deviceset::FAN_4PIN"/>
 <use ref="deviceset::C_0603"/>
+</devicesets>
+</library>
+<library name="pcbpa-connectors">
+<symbols>
+<use ref="symbol:pcbpa-connectors:CONN-6"/>
+</symbols>
+<packages>
+<use ref="package:pcbpa-connectors:JSTXH-06"/>
+</packages>
+<devicesets>
+<use ref="deviceset:pcbpa-connectors:JST-XH-06"/>
+</devicesets>
+</library>
+<library name="my-parts">
+<symbols>
+<use ref="symbol:my-parts:BAT54S"/>
+</symbols>
+<packages>
+<use ref="package:my-parts:SOT-23"/>
+</packages>
+<devicesets>
+<use ref="deviceset:my-parts:BAT54S"/>
 </devicesets>
 </library>
 </libraries>
@@ -2503,19 +2883,29 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <part name="JP1" library="" deviceset="JUMPER_2" device="" value="ESP_5V"/>
 <part name="PWR214" library="" deviceset="PWR_+5V" device=""/>
 <part name="J6" library="pcbpa-starter" deviceset="HEADER-2X10" device="" value="ESP32_SPARE"/>
-<part name="PWR215" library="" deviceset="PWR_GND" device=""/>
-<part name="PWR216" library="" deviceset="PWR_GND" device=""/>
 <part name="Q1" library="" deviceset="AO3407A" device="" value="AO3407A"/>
-<part name="J4" library="" deviceset="FAN_4PIN" device="" value="FANS_1_2"/>
+<part name="J4" library="pcbpa-connectors" deviceset="JST-XH-06" device="" value="FANS_1_2" technology=""/>
 <part name="C15" library="" deviceset="C_0805" device="" value="10uF/25V"/>
 <part name="C16" library="" deviceset="C_0603" device="" value="100nF"/>
 <part name="PWR217" library="" deviceset="PWR_GND" device=""/>
 <part name="PWR218" library="" deviceset="PWR_GND" device=""/>
-<part name="J5" library="" deviceset="FAN_4PIN" device="" value="FANS_3_4"/>
+<part name="J5" library="pcbpa-connectors" deviceset="JST-XH-06" device="" value="FANS_3_4" technology=""/>
 <part name="C17" library="" deviceset="C_0805" device="" value="10uF/25V"/>
 <part name="C18" library="" deviceset="C_0603" device="" value="100nF"/>
 <part name="PWR219" library="" deviceset="PWR_GND" device=""/>
 <part name="PWR220" library="" deviceset="PWR_GND" device=""/>
+<part name="R31" library="pcbpa-starter" deviceset="R" device="-0603" value="10k"/>
+<part name="R32" library="pcbpa-starter" deviceset="R" device="-0603" value="100R"/>
+<part name="R33" library="pcbpa-starter" deviceset="R" device="-0603" value="10k"/>
+<part name="R34" library="pcbpa-starter" deviceset="R" device="-0603" value="100R"/>
+<part name="R35" library="pcbpa-starter" deviceset="R" device="-0603" value="10k"/>
+<part name="R36" library="pcbpa-starter" deviceset="R" device="-0603" value="1k"/>
+<part name="D10" library="my-parts" deviceset="BAT54S" device="" value="BAT54S"/>
+<part name="C21" library="pcbpa-starter" deviceset="C" device="-0603" value="1nF"/>
+<part name="R37" library="pcbpa-starter" deviceset="R" device="-0603" value="10k"/>
+<part name="R38" library="pcbpa-starter" deviceset="R" device="-0603" value="1k"/>
+<part name="D11" library="my-parts" deviceset="BAT54S" device="" value="BAT54S"/>
+<part name="C22" library="pcbpa-starter" deviceset="C" device="-0603" value="1nF"/>
 </parts>
 <sheets>
 <sheet>
@@ -2524,7 +2914,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <text x="142.24" y="-76.2" size="2.032" layer="97" ratio="10" align="top-left">3. 5V PWM LEVEL SHIFTER &amp; LINE DRIVER (74AHCT125)</text>
 <text x="20.32" y="-76.2" size="2.286" layer="97" ratio="10" align="top-left">2. SOCKETED ESP32-DEVKITC V4 CONTROLLER &amp; PERIPHERAL HEADERS</text>
 <text x="20.32" y="-20.32" size="2" layer="97" ratio="10">1. USB-C 5V INPUT, +12V FAN BOOST, +3.3V LDO</text>
-<text x="254" y="-20.32" size="2" layer="97" ratio="10">5. FAN POWER SWITCH AND 4-PIN FAN HEADERS (ONE Y-CABLE = 2 FANS PER HEADER)</text>
+<text x="254" y="-20.32" size="2" layer="97" ratio="10">5. FAN POWER SWITCH AND 6-PIN JST-XH FAN HEADERS (INDIVIDUAL PWM &amp; TACH FOR FANS 1-4)</text>
 <text x="20.32" y="-81.28" size="1.5" layer="97" ratio="10">JP1: fit to run the ESP32 from USB-C. REMOVE before plugging in the DevKitC USB port.</text>
 </plain>
 <instances>
@@ -2890,8 +3280,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <instance part="JP1" gate="G$1" x="101.6" y="-91.44"/>
 <instance part="PWR214" gate="G$1" x="111.76" y="-88.9"/>
 <instance part="J6" gate="G$1" x="45.72" y="-198.12"/>
-<instance part="PWR215" gate="G$1" x="172.72" y="-142.24"/>
-<instance part="PWR216" gate="G$1" x="172.72" y="-165.1"/>
 <instance part="Q1" gate="G$1" x="314.96" y="-35.56" rot="MR90"/>
 <instance part="J4" gate="G$1" x="299.72" y="-88.9"/>
 <instance part="C15" gate="G$1" x="322.58" y="-88.9"/>
@@ -2903,6 +3291,18 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <instance part="C18" gate="G$1" x="335.28" y="-119.38"/>
 <instance part="PWR219" gate="G$1" x="322.58" y="-125.73"/>
 <instance part="PWR220" gate="G$1" x="335.28" y="-125.73"/>
+<instance part="R31" gate="G$1" x="172.72" y="-142.24" rot="R90"/>
+<instance part="R32" gate="G$1" x="200.66" y="-137.16"/>
+<instance part="R33" gate="G$1" x="172.72" y="-165.1" rot="R90"/>
+<instance part="R34" gate="G$1" x="200.66" y="-160.02"/>
+<instance part="R35" gate="G$1" x="167.64" y="-243.84" rot="R90"/>
+<instance part="R36" gate="G$1" x="175.26" y="-248.92"/>
+<instance part="D10" gate="G$1" x="187.96" y="-246.38" rot="R90"/>
+<instance part="C21" gate="G$1" x="200.66" y="-254" rot="R90"/>
+<instance part="R37" gate="G$1" x="167.64" y="-269.24" rot="R90"/>
+<instance part="R38" gate="G$1" x="175.26" y="-274.32"/>
+<instance part="D11" gate="G$1" x="187.96" y="-271.78" rot="R90"/>
+<instance part="C22" gate="G$1" x="200.66" y="-279.4" rot="R90"/>
 </instances>
 <busses/>
 <nets>
@@ -2920,10 +3320,9 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="43.18" y1="-45.72" x2="43.18" y2="-48.26" width="0.1524" layer="91"/>
 <pinref part="J1" gate="G$1" pin="GND"/>
 <wire x1="40.64" y1="-48.26" x2="43.18" y2="-48.26" width="0.1524" layer="91"/>
-<wire x1="43.18" y1="-48.26" x2="43.18" y2="-53.34" width="0.1524" layer="91"/>
+<wire x1="43.18" y1="-48.26" x2="43.18" y2="-55.88" width="0.1524" layer="91"/>
 <junction x="43.18" y="-48.26"/>
 <pinref part="J1" gate="G$1" pin="SHIELD"/>
-<wire x1="43.18" y1="-53.34" x2="43.18" y2="-55.88" width="0.1524" layer="91"/>
 <pinref part="PWR201" gate="G$1" pin="GND"/>
 <wire x1="48.26" y1="-53.34" x2="48.26" y2="-55.88" width="0.1524" layer="91"/>
 <pinref part="R28" gate="G$1" pin="2"/>
@@ -2960,32 +3359,36 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="53.34" y1="-208.28" x2="63.5" y2="-208.28" width="0.1524" layer="91"/>
 <pinref part="J6" gate="G$1" pin="20"/>
 <label x="55.88" y="-208.28" size="1.778" layer="95"/>
-<wire x1="172.72" y1="-137.16" x2="172.72" y2="-142.24" width="0.1524" layer="91"/>
-<pinref part="PWR215" gate="G$1" pin="GND"/>
-<wire x1="177.8" y1="-137.16" x2="172.72" y2="-137.16" width="0.1524" layer="91"/>
-<pinref part="U4" gate="C" pin="9"/>
-<wire x1="172.72" y1="-160.02" x2="172.72" y2="-165.1" width="0.1524" layer="91"/>
-<pinref part="PWR216" gate="G$1" pin="GND"/>
-<wire x1="177.8" y1="-160.02" x2="172.72" y2="-160.02" width="0.1524" layer="91"/>
-<pinref part="U4" gate="D" pin="12"/>
-<wire x1="292.1" y1="-83.82" x2="271.78" y2="-83.82" width="0.1524" layer="91"/>
-<pinref part="J4" gate="G$1" pin="GND"/>
-<label x="274.32" y="-83.82" size="1.778" layer="95"/>
 <wire x1="322.58" y1="-92.71" x2="322.58" y2="-95.25" width="0.1524" layer="91"/>
 <pinref part="C15" gate="G$1" pin="2"/>
 <pinref part="PWR217" gate="G$1" pin="GND"/>
 <wire x1="335.28" y1="-92.71" x2="335.28" y2="-95.25" width="0.1524" layer="91"/>
 <pinref part="C16" gate="G$1" pin="2"/>
 <pinref part="PWR218" gate="G$1" pin="GND"/>
-<wire x1="292.1" y1="-114.3" x2="271.78" y2="-114.3" width="0.1524" layer="91"/>
-<pinref part="J5" gate="G$1" pin="GND"/>
-<label x="274.32" y="-114.3" size="1.778" layer="95"/>
 <wire x1="322.58" y1="-123.19" x2="322.58" y2="-125.73" width="0.1524" layer="91"/>
 <pinref part="C17" gate="G$1" pin="2"/>
 <pinref part="PWR219" gate="G$1" pin="GND"/>
 <wire x1="335.28" y1="-123.19" x2="335.28" y2="-125.73" width="0.1524" layer="91"/>
 <pinref part="C18" gate="G$1" pin="2"/>
 <pinref part="PWR220" gate="G$1" pin="GND"/>
+<wire x1="172.72" y1="-147.32" x2="170.18" y2="-147.32" width="0.1524" layer="91"/>
+<wire x1="170.18" y1="-147.32" x2="170.18" y2="-170.18" width="0.1524" layer="91"/>
+<wire x1="170.18" y1="-170.18" x2="172.72" y2="-170.18" width="0.1524" layer="91"/>
+<pinref part="R31" gate="G$1" pin="1"/>
+<pinref part="R33" gate="G$1" pin="1"/>
+<wire x1="172.72" y1="-170.18" x2="172.72" y2="-254" width="0.1524" layer="91"/>
+<wire x1="172.72" y1="-254" x2="187.96" y2="-254" width="0.1524" layer="91"/>
+<pinref part="D10" gate="G$1" pin="A"/>
+<wire x1="187.96" y1="-254" x2="187.96" y2="-259.08" width="0.1524" layer="91"/>
+<pinref part="C21" gate="G$1" pin="1"/>
+<wire x1="200.66" y1="-259.08" x2="185.42" y2="-259.08" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="-259.08" x2="185.42" y2="-279.4" width="0.1524" layer="91"/>
+<wire x1="185.42" y1="-279.4" x2="187.96" y2="-279.4" width="0.1524" layer="91"/>
+<junction x="187.96" y="-259.08"/>
+<pinref part="D11" gate="G$1" pin="A"/>
+<wire x1="187.96" y1="-279.4" x2="187.96" y2="-284.48" width="0.1524" layer="91"/>
+<wire x1="187.96" y1="-284.48" x2="200.66" y2="-284.48" width="0.1524" layer="91"/>
+<pinref part="C22" gate="G$1" pin="1"/>
 </segment>
 <segment>
 <wire x1="185.42" y1="-97.79" x2="185.42" y2="-100.33" width="0.1524" layer="91"/>
@@ -3099,7 +3502,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <pinref part="PWR038" gate="G$1" pin="GND"/>
 <pinref part="D9" gate="G$1" pin="K"/>
 </segment>
-</net>
+<segment><wire x1="294.64" y1="-81.28" x2="274.32" y2="-81.28" width="0.1524" layer="91"/><pinref part="J4" gate="G$1" pin="1"/><label x="275.59" y="-80.78" size="1.524" layer="95"/></segment><segment><wire x1="294.64" y1="-111.76" x2="274.32" y2="-111.76" width="0.1524" layer="91"/><pinref part="J5" gate="G$1" pin="1"/><label x="275.59" y="-111.26" size="1.524" layer="95"/></segment></net>
 <net name="I2C_SCL" class="0">
 <segment>
 <wire x1="76.2" y1="-194.31" x2="76.2" y2="-200.66" width="0.1524" layer="91"/>
@@ -3122,9 +3525,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="365.76" y1="-48.26" x2="375.92" y2="-48.26" width="0.1524" layer="91"/>
 <label x="375.92" y="-48.26" size="1.27" layer="95"/>
 <pinref part="F3" gate="G$1" pin="2"/>
-<wire x1="292.1" y1="-116.84" x2="271.78" y2="-116.84" width="0.1524" layer="91"/>
-<pinref part="J5" gate="G$1" pin="+12V"/>
-<label x="274.32" y="-116.84" size="1.778" layer="95"/>
 <wire x1="322.58" y1="-115.57" x2="322.58" y2="-111.76" width="0.1524" layer="91"/>
 <wire x1="322.58" y1="-111.76" x2="335.28" y2="-111.76" width="0.1524" layer="91"/>
 <wire x1="335.28" y1="-111.76" x2="335.28" y2="-115.57" width="0.1524" layer="91"/>
@@ -3132,7 +3532,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <pinref part="C18" gate="G$1" pin="1"/>
 <label x="325.12" y="-111.76" size="1.778" layer="95"/>
 </segment>
-</net>
+<segment><wire x1="294.64" y1="-114.3" x2="274.32" y2="-114.3" width="0.1524" layer="91"/><pinref part="J5" gate="G$1" pin="2"/><label x="275.59" y="-113.8" size="1.524" layer="95"/></segment></net>
 <net name="PWM_3V3_2" class="0">
 <segment>
 <wire x1="157.48" y1="-114.3" x2="172.72" y2="-114.3" width="0.1524" layer="91"/>
@@ -3264,10 +3664,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="204.47" y1="-114.3" x2="214.63" y2="-114.3" width="0.1524" layer="91"/>
 <label x="214.63" y="-114.3" size="1.27" layer="95"/>
 <pinref part="R6" gate="G$1" pin="2"/>
-<wire x1="292.1" y1="-121.92" x2="271.78" y2="-121.92" width="0.1524" layer="91"/>
-<pinref part="J5" gate="G$1" pin="PWM"/>
-<label x="274.32" y="-121.92" size="1.778" layer="95"/>
 </segment>
+<segment><wire x1="294.64" y1="-91.44" x2="274.32" y2="-91.44" width="0.1524" layer="91"/><label x="275.59" y="-90.94" size="1.524" layer="95"/><pinref part="J4" gate="G$1" pin="5"/></segment>
 </net>
 <net name="STATUS_LED" class="0">
 <segment>
@@ -3307,10 +3705,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <label x="152.4" y="-223.52" size="1.27" layer="95"/>
 <pinref part="R13" gate="G$1" pin="2"/>
 <pinref part="R14" gate="G$1" pin="1"/>
-<wire x1="292.1" y1="-119.38" x2="271.78" y2="-119.38" width="0.1524" layer="91"/>
-<pinref part="J5" gate="G$1" pin="TACH"/>
-<label x="274.32" y="-119.38" size="1.778" layer="95"/>
 </segment>
+<segment><wire x1="294.64" y1="-93.98" x2="274.32" y2="-93.98" width="0.1524" layer="91"/><label x="275.59" y="-93.48" size="1.524" layer="95"/><pinref part="J4" gate="G$1" pin="6"/></segment>
 </net>
 <net name="Net-_Q1-G_" class="0">
 <segment>
@@ -3330,9 +3726,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="345.44" y1="-48.26" x2="355.6" y2="-48.26" width="0.1524" layer="91"/>
 <label x="355.6" y="-48.26" size="1.27" layer="95"/>
 <pinref part="F2" gate="G$1" pin="2"/>
-<wire x1="292.1" y1="-86.36" x2="271.78" y2="-86.36" width="0.1524" layer="91"/>
-<pinref part="J4" gate="G$1" pin="+12V"/>
-<label x="274.32" y="-86.36" size="1.778" layer="95"/>
 <wire x1="322.58" y1="-85.09" x2="322.58" y2="-81.28" width="0.1524" layer="91"/>
 <wire x1="322.58" y1="-81.28" x2="335.28" y2="-81.28" width="0.1524" layer="91"/>
 <wire x1="335.28" y1="-81.28" x2="335.28" y2="-85.09" width="0.1524" layer="91"/>
@@ -3340,7 +3733,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <pinref part="C16" gate="G$1" pin="1"/>
 <label x="325.12" y="-81.28" size="1.778" layer="95"/>
 </segment>
-</net>
+<segment><wire x1="294.64" y1="-83.82" x2="274.32" y2="-83.82" width="0.1524" layer="91"/><pinref part="J4" gate="G$1" pin="2"/><label x="275.59" y="-83.32" size="1.524" layer="95"/></segment></net>
 <net name="PWM_3V3_1" class="0">
 <segment>
 <wire x1="172.72" y1="-91.44" x2="172.72" y2="-92.71" width="0.1524" layer="91"/>
@@ -3389,10 +3782,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <label x="152.4" y="-198.12" size="1.27" layer="95"/>
 <pinref part="R12" gate="G$1" pin="1"/>
 <pinref part="R11" gate="G$1" pin="2"/>
-<wire x1="292.1" y1="-88.9" x2="271.78" y2="-88.9" width="0.1524" layer="91"/>
-<pinref part="J4" gate="G$1" pin="TACH"/>
-<label x="274.32" y="-88.9" size="1.778" layer="95"/>
 </segment>
+<segment><wire x1="294.64" y1="-88.9" x2="274.32" y2="-88.9" width="0.1524" layer="91"/><label x="275.59" y="-88.4" size="1.524" layer="95"/><pinref part="J4" gate="G$1" pin="4"/></segment>
 </net>
 <net name="Net-_Q2-G_" class="0">
 <segment>
@@ -3447,6 +3838,17 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="38.1" y1="-208.28" x2="27.94" y2="-208.28" width="0.1524" layer="91"/>
 <pinref part="J6" gate="G$1" pin="19"/>
 <label x="30.48" y="-208.28" size="1.778" layer="95"/>
+<wire x1="167.64" y1="-238.76" x2="187.96" y2="-238.76" width="0.1524" layer="91"/>
+<pinref part="R35" gate="G$1" pin="2"/>
+<pinref part="D10" gate="G$1" pin="K"/>
+<wire x1="187.96" y1="-238.76" x2="182.88" y2="-238.76" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="-238.76" x2="182.88" y2="-264.16" width="0.1524" layer="91"/>
+<wire x1="182.88" y1="-264.16" x2="167.64" y2="-264.16" width="0.1524" layer="91"/>
+<junction x="182.88" y="-238.76"/>
+<pinref part="R37" gate="G$1" pin="2"/>
+<wire x1="167.64" y1="-264.16" x2="187.96" y2="-264.16" width="0.1524" layer="91"/>
+<junction x="182.88" y="-264.16"/>
+<pinref part="D11" gate="G$1" pin="K"/>
 </segment>
 <segment>
 <wire x1="167.64" y1="-187.96" x2="167.64" y2="-189.23" width="0.1524" layer="91"/>
@@ -3511,10 +3913,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="204.47" y1="-91.44" x2="214.63" y2="-91.44" width="0.1524" layer="91"/>
 <label x="214.63" y="-91.44" size="1.27" layer="95"/>
 <pinref part="R4" gate="G$1" pin="2"/>
-<wire x1="292.1" y1="-91.44" x2="271.78" y2="-91.44" width="0.1524" layer="91"/>
-<pinref part="J4" gate="G$1" pin="PWM"/>
-<label x="274.32" y="-91.44" size="1.778" layer="95"/>
 </segment>
+<segment><wire x1="294.64" y1="-86.36" x2="274.32" y2="-86.36" width="0.1524" layer="91"/><label x="275.59" y="-85.86" size="1.524" layer="95"/><pinref part="J4" gate="G$1" pin="3"/></segment>
 </net>
 <net name="Net-_R6-Pad1_" class="0">
 <segment>
@@ -3657,7 +4057,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <label x="55.88" y="-190.5" size="1.778" layer="95"/>
 </segment>
 </net>
-<net name="GPIO34" class="0">
+<net name="TACH_3V3_3" class="0">
 <segment>
 <wire x1="106.68" y1="-160.02" x2="116.84" y2="-160.02" width="0.1524" layer="91"/>
 <pinref part="U1" gate="G$1" pin="IO34"/>
@@ -3665,9 +4065,17 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="38.1" y1="-187.96" x2="27.94" y2="-187.96" width="0.1524" layer="91"/>
 <pinref part="J6" gate="G$1" pin="3"/>
 <label x="30.48" y="-187.96" size="1.778" layer="95"/>
+<wire x1="180.34" y1="-248.92" x2="180.34" y2="-256.54" width="0.1524" layer="91"/>
+<wire x1="180.34" y1="-256.54" x2="198.12" y2="-256.54" width="0.1524" layer="91"/>
+<wire x1="198.12" y1="-256.54" x2="198.12" y2="-246.38" width="0.1524" layer="91"/>
+<pinref part="R36" gate="G$1" pin="2"/>
+<pinref part="D10" gate="G$1" pin="COM"/>
+<wire x1="198.12" y1="-246.38" x2="200.66" y2="-246.38" width="0.1524" layer="91"/>
+<wire x1="200.66" y1="-246.38" x2="200.66" y2="-248.92" width="0.1524" layer="91"/>
+<pinref part="C21" gate="G$1" pin="2"/>
 </segment>
 </net>
-<net name="GPIO35" class="0">
+<net name="TACH_3V3_4" class="0">
 <segment>
 <wire x1="106.68" y1="-162.56" x2="116.84" y2="-162.56" width="0.1524" layer="91"/>
 <pinref part="U1" gate="G$1" pin="IO35"/>
@@ -3675,6 +4083,14 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="53.34" y1="-187.96" x2="63.5" y2="-187.96" width="0.1524" layer="91"/>
 <pinref part="J6" gate="G$1" pin="4"/>
 <label x="55.88" y="-187.96" size="1.778" layer="95"/>
+<wire x1="180.34" y1="-274.32" x2="180.34" y2="-281.94" width="0.1524" layer="91"/>
+<wire x1="180.34" y1="-281.94" x2="198.12" y2="-281.94" width="0.1524" layer="91"/>
+<wire x1="198.12" y1="-281.94" x2="198.12" y2="-271.78" width="0.1524" layer="91"/>
+<pinref part="R38" gate="G$1" pin="2"/>
+<pinref part="D11" gate="G$1" pin="COM"/>
+<wire x1="198.12" y1="-271.78" x2="200.66" y2="-271.78" width="0.1524" layer="91"/>
+<wire x1="200.66" y1="-271.78" x2="200.66" y2="-274.32" width="0.1524" layer="91"/>
+<pinref part="C22" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="VBUS_USB" class="0" pcbpa-signal="dc" pcbpa-current="1.5" pcbpa-voltage="5">
@@ -3730,7 +4146,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <label x="91.44" y="-93.98" size="1.778" layer="95" rot="R90"/>
 </segment>
 </net>
-<net name="GPIO17" class="0">
+<net name="PWM_3V3_3" class="0">
 <segment>
 <wire x1="106.68" y1="-132.08" x2="116.84" y2="-132.08" width="0.1524" layer="91"/>
 <pinref part="U1" gate="G$1" pin="IO17"/>
@@ -3738,9 +4154,12 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="38.1" y1="-200.66" x2="27.94" y2="-200.66" width="0.1524" layer="91"/>
 <pinref part="J6" gate="G$1" pin="13"/>
 <label x="30.48" y="-200.66" size="1.778" layer="95"/>
+<wire x1="177.8" y1="-137.16" x2="172.72" y2="-137.16" width="0.1524" layer="91"/>
+<pinref part="U4" gate="C" pin="9"/>
+<pinref part="R31" gate="G$1" pin="2"/>
 </segment>
 </net>
-<net name="GPIO18" class="0">
+<net name="PWM_3V3_4" class="0">
 <segment>
 <wire x1="106.68" y1="-134.62" x2="116.84" y2="-134.62" width="0.1524" layer="91"/>
 <pinref part="U1" gate="G$1" pin="IO18"/>
@@ -3748,6 +4167,9 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="53.34" y1="-200.66" x2="63.5" y2="-200.66" width="0.1524" layer="91"/>
 <pinref part="J6" gate="G$1" pin="14"/>
 <label x="55.88" y="-200.66" size="1.778" layer="95"/>
+<wire x1="177.8" y1="-160.02" x2="172.72" y2="-160.02" width="0.1524" layer="91"/>
+<pinref part="U4" gate="D" pin="12"/>
+<pinref part="R33" gate="G$1" pin="2"/>
 </segment>
 </net>
 <net name="GPIO27" class="0">
@@ -3770,6 +4192,46 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <label x="30.48" y="-190.5" size="1.778" layer="95"/>
 </segment>
 </net>
+<net name="N$1" class="0">
+<segment>
+<wire x1="193.04" y1="-137.16" x2="195.58" y2="-137.16" width="0.1524" layer="91"/>
+<pinref part="U4" gate="C" pin="8"/>
+<pinref part="R32" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="N$2" class="0">
+<segment>
+<wire x1="193.04" y1="-160.02" x2="195.58" y2="-160.02" width="0.1524" layer="91"/>
+<pinref part="U4" gate="D" pin="11"/>
+<pinref part="R34" gate="G$1" pin="1"/>
+</segment>
+</net>
+<net name="PWM_5V_3" class="0">
+<segment><wire x1="205.74" y1="-137.16" x2="214.63" y2="-137.16" width="0.1524" layer="91"/><pinref part="R32" gate="G$1" pin="2"/><label x="214.63" y="-137.16" size="1.27" layer="95"/></segment><segment><wire x1="294.64" y1="-116.84" x2="274.32" y2="-116.84" width="0.1524" layer="91"/><label x="275.59" y="-116.34" size="1.524" layer="95"/><pinref part="J5" gate="G$1" pin="3"/></segment>
+</net>
+<net name="PWM_5V_4" class="0">
+<segment><wire x1="205.74" y1="-160.02" x2="214.63" y2="-160.02" width="0.1524" layer="91"/><pinref part="R34" gate="G$1" pin="2"/><label x="214.63" y="-160.02" size="1.27" layer="95"/></segment><segment><wire x1="294.64" y1="-121.92" x2="274.32" y2="-121.92" width="0.1524" layer="91"/><label x="275.59" y="-121.42" size="1.524" layer="95"/><pinref part="J5" gate="G$1" pin="5"/></segment>
+</net>
+<net name="TACH_RAW_3" class="0">
+<segment>
+<wire x1="167.64" y1="-248.92" x2="170.18" y2="-248.92" width="0.1524" layer="91"/>
+<pinref part="R35" gate="G$1" pin="1"/>
+<pinref part="R36" gate="G$1" pin="1"/>
+<wire x1="170.18" y1="-248.92" x2="167.64" y2="-248.92" width="0.1524" layer="91"/>
+<label x="167.64" y="-248.92" size="1.778" layer="95" xref="yes"/>
+</segment>
+<segment><wire x1="294.64" y1="-119.38" x2="274.32" y2="-119.38" width="0.1524" layer="91"/><label x="275.59" y="-118.88" size="1.524" layer="95"/><pinref part="J5" gate="G$1" pin="4"/></segment>
+</net>
+<net name="TACH_RAW_4" class="0">
+<segment>
+<wire x1="167.64" y1="-274.32" x2="170.18" y2="-274.32" width="0.1524" layer="91"/>
+<pinref part="R37" gate="G$1" pin="1"/>
+<pinref part="R38" gate="G$1" pin="1"/>
+<wire x1="170.18" y1="-274.32" x2="167.64" y2="-274.32" width="0.1524" layer="91"/>
+<label x="167.64" y="-274.32" size="1.778" layer="95" xref="yes"/>
+</segment>
+<segment><wire x1="294.64" y1="-124.46" x2="274.32" y2="-124.46" width="0.1524" layer="91"/><label x="275.59" y="-123.96" size="1.524" layer="95"/><pinref part="J5" gate="G$1" pin="6"/></segment>
+</net>
 </nets>
 </sheet>
 </sheets>
@@ -3787,12 +4249,16 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <grid distance="0.1" unitdist="mm" unit="mm" style="lines" multiple="1" display="no" altdistance="0.01" altunitdist="inch" altunit="inch"/>
 <layers base="v2">
 </layers>
-<board>
+<board pcbpa-mask="black">
 <plain>
-<wire x1="0" y1="-52" x2="0" y2="0" width="0.15" layer="20"/>
-<wire x1="0" y1="0" x2="72.5" y2="0" width="0.15" layer="20"/>
-<wire x1="72.5" y1="0" x2="72.5" y2="-52" width="0.15" layer="20"/>
-<wire x1="72.5" y1="-52" x2="0" y2="-52" width="0.15" layer="20"/>
+<wire x1="0" y1="-51" x2="0" y2="-1" width="0" layer="20"/>
+<wire x1="0" y1="-51" x2="1" y2="-52" width="0" layer="20" curve="90"/>
+<wire x1="0" y1="-1" x2="1" y2="0" width="0" layer="20" curve="-90"/>
+<wire x1="1" y1="0" x2="71.5" y2="0" width="0" layer="20"/>
+<wire x1="71.5" y1="0" x2="72.5" y2="-1" width="0" layer="20" curve="-90"/>
+<wire x1="72.5" y1="-1" x2="72.5" y2="-51" width="0" layer="20"/>
+<wire x1="72.5" y1="-51" x2="71.5" y2="-52" width="0" layer="20" curve="-90"/>
+<wire x1="71.5" y1="-52" x2="1" y2="-52" width="0" layer="20"/>
 <text x="2.57" y="-51" size="0.7" layer="21" rot="R90" ratio="15" align="center">36</text>
 <text x="2.57" y="-43.8" size="0.7" layer="21" rot="R90" ratio="15" align="center">39</text>
 <text x="5.11" y="-51" size="0.7" layer="21" rot="R90" ratio="15" align="center">34</text>
@@ -3846,6 +4312,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <packages>
 <use ref="package:pcbpa-starter:TERMINAL-5.08-2"/>
 <use ref="package:pcbpa-starter:2X10"/>
+<use ref="package:pcbpa-starter:0603"/>
 </packages>
 </library>
 <library name="spare">
@@ -3867,6 +4334,16 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <use ref="package:kicad:SOT-23"/>
 <use ref="package:kicad:FanPinHeader_1x04_P2.54mm_Vertical"/>
 <use ref="package:kicad:C_0603_1608Metric"/>
+</packages>
+</library>
+<library name="pcbpa-connectors">
+<packages>
+<use ref="package:pcbpa-connectors:JSTXH-06"/>
+</packages>
+</library>
+<library name="my-parts">
+<packages>
+<use ref="package:my-parts:SOT-23"/>
 </packages>
 </library>
 </libraries>
@@ -3961,9 +4438,9 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <attribute name="NAME" x="9.55" y="-39.2075" size="1" layer="25" ratio="15" align="center" display="value" rot="R90"/>
 <attribute name="VALUE" x="11.605" y="-38.5575" size="0.9" layer="21" ratio="17" align="center" display="off"/>
 </element>
-<element name="F2" library="kicad" package="Fuse_1812_4532Metric" value="0.5A_PTC" x="35.8" y="-38.9" smashed="yes">
-<attribute name="NAME" x="39.425" y="-39.245" size="1" layer="25" ratio="15" align="center" display="value"/>
-<attribute name="VALUE" x="30.5865" y="-37.6965" size="0.9" layer="21" ratio="17" align="center" display="off"/>
+<element name="F2" library="kicad" package="Fuse_1812_4532Metric" value="0.5A_PTC" x="35.8" y="-37.8" smashed="yes">
+<attribute name="NAME" x="39.425" y="-38.145" size="1" layer="25" ratio="15" align="center" display="value"/>
+<attribute name="VALUE" x="30.5865" y="-36.5965" size="0.9" layer="21" ratio="17" align="center" display="off"/>
 </element>
 <element name="R13" library="kicad" package="R_0603_1608Metric" value="10k" x="36.5" y="-31.6" smashed="yes">
 <attribute name="NAME" x="36.945" y="-30.2825" size="0.8" layer="25" ratio="25" align="center" display="value"/>
@@ -3981,13 +4458,13 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <attribute name="NAME" x="58.553" y="-31.37" size="0.8" layer="25" ratio="25" align="center" display="value"/>
 <attribute name="VALUE" x="57.649" y="-29.118" size="0.8" layer="21" ratio="19" rot="R90" align="center" display="off"/>
 </element>
-<element name="U1" library="kicad" package="ESP32-DevKitC-V4_Socket_2x19_P2.54mm_W25.4mm" value="ESP32-DevKitC-V4" x="48.2" y="-14.3" smashed="yes" rot="R270">
-<attribute name="NAME" x="33" y="-4" size="1" layer="25" ratio="15" align="center"/>
-<attribute name="VALUE" x="33.237" y="-0.035" size="0.9" layer="21" ratio="17" align="center" display="off"/>
+<element name="U1" library="kicad" package="ESP32-DevKitC-V4_Socket_2x19_P2.54mm_W25.4mm" value="ESP32-DevKitC-V4" x="47.8" y="-14.3" smashed="yes" rot="R270">
+<attribute name="NAME" x="32.6" y="-4" size="1" layer="25" ratio="15" align="center"/>
+<attribute name="VALUE" x="32.837" y="-0.035" size="0.9" layer="21" ratio="17" align="center" display="off"/>
 </element>
-<element name="F3" library="kicad" package="Fuse_1812_4532Metric" value="0.5A_PTC" x="35.8" y="-43.2" smashed="yes">
-<attribute name="NAME" x="39.325" y="-45.645" size="1" layer="25" ratio="15" align="center" display="value"/>
-<attribute name="VALUE" x="32.275" y="-44.975" size="1" layer="21" ratio="15" rot="R90" align="center" display="off"/>
+<element name="F3" library="kicad" package="Fuse_1812_4532Metric" value="0.5A_PTC" x="35.8" y="-42" smashed="yes">
+<attribute name="NAME" x="39.325" y="-44.445" size="1" layer="25" ratio="15" align="center" display="value"/>
+<attribute name="VALUE" x="32.275" y="-43.775" size="1" layer="21" ratio="15" rot="R90" align="center" display="off"/>
 </element>
 <element name="R12" library="kicad" package="R_0603_1608Metric" value="1k" x="31.5" y="-32" smashed="yes">
 <attribute name="NAME" x="29.449" y="-32.5385" size="0.8" layer="25" ratio="19" align="center" display="value" rot="R90"/>
@@ -4117,9 +4594,9 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <attribute name="NAME" x="23.7" y="-39.295" size="1" layer="25" ratio="15" align="center"/>
 <attribute name="VALUE" x="22" y="-39.4" size="1" layer="51" ratio="15" align="center" display="off"/>
 </element>
-<element name="J4" library="" package="FanPinHeader_1x04_P2.54mm_Vertical" value="FANS_1_2" x="44" y="-47" smashed="yes">
-<attribute name="NAME" x="41.765" y="-48.735" size="1" layer="25" ratio="15" align="center"/>
-<attribute name="VALUE" x="48.05" y="-51.35" size="1" layer="51" ratio="15" align="center" display="off"/>
+<element name="J4" library="pcbpa-connectors" package="JSTXH-06" value="FANS_1_2" x="45" y="-47" smashed="yes">
+<attribute name="NAME" x="42.765" y="-48.735" size="1" layer="25" ratio="15" align="center"/>
+<attribute name="VALUE" x="49.05" y="-51.35" size="1" layer="51" ratio="15" align="center" display="off"/>
 </element>
 <element name="C15" library="" package="C_0805_2012Metric" value="10uF/25V" x="47" y="-41.4" smashed="yes">
 <attribute name="NAME" x="44.235" y="-39.87" size="1" layer="25" ratio="15" align="center"/>
@@ -4129,9 +4606,9 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <attribute name="NAME" x="53.06" y="-40.145" size="1" layer="25" ratio="15" align="center"/>
 <attribute name="VALUE" x="50.5" y="-42.83" size="1" layer="51" ratio="15" align="center" display="off"/>
 </element>
-<element name="J5" library="" package="FanPinHeader_1x04_P2.54mm_Vertical" value="FANS_3_4" x="59" y="-47" smashed="yes">
-<attribute name="NAME" x="56.765" y="-49.535" size="1" layer="25" ratio="15" align="center"/>
-<attribute name="VALUE" x="63.05" y="-51.35" size="1" layer="51" ratio="15" align="center" display="off"/>
+<element name="J5" library="pcbpa-connectors" package="JSTXH-06" value="FANS_3_4" x="63.5" y="-47" smashed="yes">
+<attribute name="NAME" x="61.265" y="-49.535" size="1" layer="25" ratio="15" align="center"/>
+<attribute name="VALUE" x="67.55" y="-51.35" size="1" layer="51" ratio="15" align="center" display="off"/>
 </element>
 <element name="C17" library="" package="C_0805_2012Metric" value="10uF/25V" x="62" y="-41.4" smashed="yes">
 <attribute name="NAME" x="59.035" y="-41.77" size="1" layer="25" ratio="15" align="center"/>
@@ -4141,6 +4618,18 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <attribute name="NAME" x="66.16" y="-42.745" size="1" layer="25" ratio="15" align="center"/>
 <attribute name="VALUE" x="65.5" y="-42.83" size="1" layer="51" ratio="15" align="center" display="off"/>
 </element>
+<element name="R31" library="pcbpa-starter" package="0603" value="10k" x="40.64" y="-38.1" rot="R90"/>
+<element name="R32" library="pcbpa-starter" package="0603" value="100R" x="55.8" y="-40" rot="R270"/>
+<element name="R33" library="pcbpa-starter" package="0603" value="10k" x="43.5" y="-36.5" rot="R90"/>
+<element name="R34" library="pcbpa-starter" package="0603" value="100R" x="58.42" y="-34.925" rot="R270"/>
+<element name="R35" library="pcbpa-starter" package="0603" value="10k" x="61.8" y="-35.8" rot="R90"/>
+<element name="R36" library="pcbpa-starter" package="0603" value="1k" x="55.8" y="-42.8" rot="R270"/>
+<element name="D10" library="my-parts" package="SOT-23" value="BAT54S" x="22.225" y="-41.275" rot="R0"/>
+<element name="C21" library="pcbpa-starter" package="0603" value="1nF" x="25.5" y="-42.5" rot="R0"/>
+<element name="R37" library="pcbpa-starter" package="0603" value="10k" x="69.75" y="-42.545" rot="R90"/>
+<element name="R38" library="pcbpa-starter" package="0603" value="1k" x="46.2" y="-37.5" rot="R180"/>
+<element name="D11" library="my-parts" package="SOT-23" value="BAT54S" x="20.5" y="-32" rot="R0"/>
+<element name="C22" library="pcbpa-starter" package="0603" value="1nF" x="20.5" y="-28" rot="R270"/>
 </elements>
 <signals>
 <signal name="V_FAN_SW" pcbpa-width="0.8" pcbpa-signal="dc" pcbpa-current="0.32" pcbpa-voltage="12">
@@ -4152,9 +4641,13 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="24.5" y1="-37.2" x2="24.3" y2="-37" width="0.8" layer="1"/>
 <wire x1="24.5" y1="-37.4" x2="24.5" y2="-37.2" width="0.8" layer="1"/>
 <wire x1="26.6" y1="-39.5" x2="24.5" y2="-37.4" width="0.8" layer="1"/>
-<wire x1="26.6" y1="-39.5" x2="30.3" y2="-43.2" width="0.8" layer="1"/>
-<wire x1="30.3" y1="-43.2" x2="33.6625" y2="-43.2" width="0.8" layer="1"/>
-<wire x1="33.6625" y1="-43.2" x2="33.6625" y2="-38.9" width="0.8" layer="1"/>
+<wire x1="26.6" y1="-39.5" x2="26.625" y2="-39.5" width="0.8" layer="1"/>
+<wire x1="26.625" y1="-39.5" x2="28" y2="-39.5" width="0.8" layer="1"/>
+<wire x1="28" y1="-39.5" x2="28.6875" y2="-40.1875" width="0.8" layer="1"/>
+<wire x1="28.6875" y1="-40.1875" x2="28.6875" y2="-40.5" width="0.8" layer="1"/>
+<wire x1="28.6875" y1="-40.5" x2="30.1875" y2="-42" width="0.8" layer="1"/>
+<wire x1="30.1875" y1="-42" x2="33.6625" y2="-42" width="0.8" layer="1"/>
+<wire x1="33.6625" y1="-42" x2="33.6625" y2="-37.8" width="0.8" layer="1"/>
 </signal>
 <signal name="GND" pcbpa-width="0.35">
 <via x="2.4" y="-3.5" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4207,6 +4700,12 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="22" y="-42.1" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="23.6" y="-47.5" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="28" y="-3.1" extent="1-16" drill="0.3" diameter="0.6"/>
+<contactref element="C21" pad="1"/>
+<contactref element="C22" pad="1"/>
+<contactref element="D10" pad="1"/>
+<contactref element="D11" pad="1"/>
+<contactref element="R31" pad="1"/>
+<contactref element="R33" pad="1"/>
 <via x="28" y="-8" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="28" y="-13" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="27.9" y="-17.9" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4222,9 +4721,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="32.3" y="-18.2" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="33.8" y="-33.2" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="32.5" y="-39" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="32.5" y="-42.2" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="33" y="-48" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="38" y="-3.1" extent="1-16" drill="0.3" diameter="0.6"/>
+<via x="37.4" y="-3.1" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="37.9" y="-7.9" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="37.9" y="-12.8" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="39.3" y="-29.2" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4240,7 +4738,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="43.3" y="-32.7" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="43" y="-38" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="43" y="-43" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="42.5" y="-46.6" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="47.8" y="-3.6" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="48" y="-8" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="48" y="-13" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4253,8 +4750,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="53" y="-8" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="53" y="-13" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="53" y="-18" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="53" y="-23" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="52.6" y="-28.3" extent="1-16" drill="0.3" diameter="0.6"/>
+<via x="52.6" y="-23" extent="1-16" drill="0.3" diameter="0.6"/>
+<via x="52.2" y="-28.3" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="52.2" y="-34" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="52.2" y="-38" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="52.2" y="-43" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4268,7 +4765,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="58" y="-33" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="57.8" y="-37.1" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="58" y="-43" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="57.5" y="-47.7" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="63" y="-3" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="63" y="-8" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="63" y="-13" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4278,7 +4774,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="62.2" y="-33" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="63" y="-38" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="62.1" y="-42.2" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="63.1" y="-48.4" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="68" y="-3" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="68" y="-8" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="68" y="-13" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4288,7 +4783,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="68.3" y="-32.5" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="68" y="-38" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="68" y="-43" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="68" y="-48" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="30.6" y="-40.9" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="30.6" y="-38.1" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="42.67" y="-34" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4296,10 +4790,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="50.53" y="-28.99" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="51.82" y="-33.1" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="50.53" y="-38.21" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="54.28" y="-35.54" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="56.68" y="-35.47" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="54.28" y="-31.73" extent="1-16" drill="0.3" diameter="0.6"/>
-<via x="56.68" y="-31.66" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="44.85" y="-10.5" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="45.65" y="-10.5" extent="1-16" drill="0.3" diameter="0.6"/>
 <via x="26.06" y="-32.85" extent="1-16" drill="0.3" diameter="0.6"/>
@@ -4349,10 +4839,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="50.525" y1="-29.79" x2="50.53" y2="-28.99" width="0.3" layer="1"/>
 <wire x1="50.525" y1="-33.6" x2="51.82" y2="-33.1" width="0.3" layer="1"/>
 <wire x1="50.525" y1="-37.41" x2="50.53" y2="-38.21" width="0.3" layer="1"/>
-<wire x1="55.475" y1="-36.14" x2="54.28" y2="-35.54" width="0.3" layer="1"/>
-<wire x1="55.475" y1="-34.87" x2="56.68" y2="-35.47" width="0.3" layer="1"/>
-<wire x1="55.475" y1="-32.33" x2="54.28" y2="-31.73" width="0.3" layer="1"/>
-<wire x1="55.475" y1="-31.06" x2="56.68" y2="-31.66" width="0.3" layer="1"/>
 <wire x1="44.85" y1="-11.7" x2="44.85" y2="-10.5" width="0.3" layer="1"/>
 <wire x1="44.85" y1="-11.7" x2="45.65" y2="-10.5" width="0.3" layer="1"/>
 <wire x1="26.0625" y1="-32.05" x2="26.06" y2="-32.85" width="0.3" layer="1"/>
@@ -4439,8 +4925,6 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <contactref element="C1" pad="2"/>
 <contactref element="R30" pad="2"/>
 <contactref element="J6" pad="20"/>
-<contactref element="U4" pad="9"/>
-<contactref element="U4" pad="12"/>
 <contactref element="J4" pad="1"/>
 <contactref element="C15" pad="2"/>
 <contactref element="C16" pad="2"/>
@@ -4460,9 +4944,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <vertex x="0.5" y="-59.5"/>
 </polygon>
 <wire x1="20.05" y1="-8.6" x2="18.2" y2="-7.5" width="1" layer="1"/>
-<wire x1="18.2" y1="-7.5" x2="15.6375" y2="-7.5" width="0.6" layer="1"/>
-<wire x1="47.325" y1="-33.5" x2="50.525" y2="-33.6" width="0.3" layer="1"/>
-<wire x1="47.325" y1="-29.5" x2="50.525" y2="-29.79" width="0.3" layer="1"/>
+<wire x1="18.2" y1="-7.5" x2="16.74" y2="-7.5" width="0.6" layer="1"/>
 <wire x1="26.0625" y1="-32.05" x2="24.4" y2="-31.2" width="0.4" layer="1"/>
 <wire x1="24.4" y1="-31.2" x2="21.4" y2="-28.2" width="0.5" layer="16"/>
 <wire x1="21.4" y1="-28.2" x2="21.4" y2="-26.4" width="0.5" layer="16"/>
@@ -4472,6 +4954,41 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="29.2" y1="-30.5" x2="29.2" y2="-31.5" width="0.4" layer="1"/>
 <wire x1="29.2" y1="-31.5" x2="28.6" y2="-32.05" width="0.4" layer="1"/>
 <wire x1="28.6" y1="-32.05" x2="26.0625" y2="-32.05" width="0.4" layer="1"/>
+<wire x1="55.475" y1="-34.87" x2="57.5575" y2="-34.87" width="0.35" layer="1"/>
+<wire x1="57.5575" y1="-34.87" x2="57.625" y2="-34.9375" width="0.35" layer="1"/>
+<wire x1="55.475" y1="-31.06" x2="57.6225" y2="-31.06" width="0.35" layer="1"/>
+<wire x1="57.6225" y1="-31.06" x2="57.625" y2="-31.0625" width="0.35" layer="1"/>
+<wire x1="18" y1="-43.1" x2="16.5625" y2="-44.5375" width="0.35" layer="1"/>
+<wire x1="16.5625" y1="-44.5375" x2="16.5625" y2="-46.9375" width="0.35" layer="1"/>
+<wire x1="16.5625" y1="-46.9375" x2="17.125" y2="-47.5" width="0.35" layer="1"/>
+<wire x1="17.125" y1="-47.5" x2="17.1" y2="-47.5" width="0.35" layer="1"/>
+<wire x1="16.5625" y1="-46.9375" x2="16" y2="-47.5" width="0.35" layer="1"/>
+<wire x1="16" y1="-47.5" x2="13.5" y2="-47.5" width="0.35" layer="1"/>
+<wire x1="17.1" y1="-47.5" x2="19.6875" y2="-47.5" width="0.35" layer="16"/>
+<wire x1="19.6875" y1="-47.5" x2="23.6" y2="-47.5" width="0.35" layer="1"/>
+<wire x1="55.42" y1="-27" x2="54.2325" y2="-28.1875" width="0.35" layer="1"/>
+<wire x1="54.2325" y1="-28.1875" x2="53.475" y2="-28.1875" width="0.35" layer="1"/>
+<wire x1="53.475" y1="-28.1875" x2="53.225" y2="-28.1875" width="0.35" layer="16"/>
+<wire x1="53.225" y1="-28.1875" x2="53.1125" y2="-28.3" width="0.35" layer="16"/>
+<wire x1="53.1125" y1="-28.3" x2="52.2" y2="-28.3" width="0.35" layer="16"/>
+<wire x1="51.605566" y1="-27.705566" x2="51.605566" y2="-27.130566" width="0.35" layer="16"/>
+<wire x1="51.6" y1="-24" x2="52.6" y2="-23" width="0.35" layer="16"/>
+<wire x1="3" y1="-43" x2="3.8125" y2="-43.8125" width="0.35" layer="1"/>
+<wire x1="3.8125" y1="-43.8125" x2="3.8125" y2="-47.0875" width="0.35" layer="1"/>
+<wire x1="3.8125" y1="-47.0875" x2="3.6" y2="-47.3" width="0.35" layer="1"/>
+<wire x1="58" y1="-33" x2="58.25" y2="-33.25" width="0.35" layer="1"/>
+<wire x1="58.25" y1="-33.25" x2="59.0625" y2="-33.25" width="0.35" layer="1"/>
+<wire x1="59.0625" y1="-33.25" x2="59.5625" y2="-33.75" width="0.35" layer="1"/>
+<wire x1="59.5625" y1="-33.75" x2="59.5625" y2="-35.3125" width="0.35" layer="1"/>
+<wire x1="59.5625" y1="-35.3125" x2="57.8" y2="-37.075" width="0.35" layer="16"/>
+<wire x1="57.8" y1="-37.075" x2="57.8" y2="-37.1" width="0.35" layer="16"/>
+<via x="57.625" y="-34.9375" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="57.625" y="-31.0625" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="19.6875" y="-47.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="53.475" y="-28.1875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="59.5625" y="-35.3125" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="51.6" y1="-24" x2="51.6" y2="-27.132025" width="0.35" layer="16"/>
+<wire x1="51.605566" y1="-27.705566" x2="52.2" y2="-28.3" width="0.35" layer="16"/>
 </signal>
 <signal name="+12V" pcbpa-width="0.8" pcbpa-signal="dc" pcbpa-current="0.32" pcbpa-voltage="12" pcbpa-source="D2" pcbpa-loads="Q1=0.32A">
 <contactref element="R21" pad="1"/>
@@ -4501,7 +5018,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="20.25" y="-38.75" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="21.875" y="-18.875" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
-<signal name="+5V" pcbpa-width="0.6" pcbpa-signal="dc" pcbpa-current="1.5" pcbpa-voltage="5" pcbpa-source="F1" pcbpa-loads="L1=0.9A, JP1=0.5A, U3=0.05A, U4=0.05A">
+<signal name="+5V" pcbpa-signal="dc" pcbpa-current="1.5" pcbpa-voltage="5" pcbpa-source="F1" pcbpa-loads="L1=0.9A, JP1=0.5A, U3=0.05A, U4=0.05A">
 <contactref element="U4" pad="14"/>
 <contactref element="U3" pad="3"/>
 <contactref element="C10" pad="1"/>
@@ -4533,13 +5050,14 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="16.8" y1="-25.4" x2="38.4" y2="-25.4" width="0.7" layer="1"/>
 <wire x1="38.4" y1="-25.4" x2="44.85" y2="-18.9" width="0.7" layer="1"/>
 <wire x1="44.85" y1="-18.9" x2="44.85" y2="-16.3" width="0.7" layer="1"/>
-<wire x1="38.4" y1="-25.4" x2="59.1" y2="-25.4" width="0.7" layer="1"/>
-<wire x1="59.1" y1="-25.4" x2="59.63" y2="-25.93" width="0.42" layer="1"/>
-<wire x1="59.63" y1="-25.93" x2="59.63" y2="-28.4" width="0.42" layer="1"/>
-<wire x1="59.63" y1="-28.4" x2="58.925" y2="-29.1" width="0.42" layer="1"/>
-<wire x1="58.925" y1="-29.1" x2="58.925" y2="-30.1" width="0.42" layer="1"/>
-<wire x1="58.925" y1="-30.1" x2="58.6" y2="-29.79" width="0.42" layer="1"/>
-<wire x1="58.6" y1="-29.79" x2="55.475" y2="-29.79" width="0.42" layer="1"/>
+<wire x1="55.475" y1="-29.79" x2="58.615" y2="-29.79" width="0.55" layer="1"/>
+<wire x1="58.615" y1="-29.79" x2="58.925" y2="-30.1" width="0.55" layer="1"/>
+<wire x1="58.925" y1="-29.1" x2="58.925" y2="-30.1" width="0.53" layer="1"/>
+<wire x1="38.4" y1="-25.6" x2="58.93" y2="-25.6" width="0.7" layer="1"/>
+<wire x1="38.4" y1="-25.4" x2="38.4" y2="-25.6" width="0.7" layer="1"/>
+<wire x1="58.93" y1="-25.6" x2="59.23" y2="-25.9" width="0.53" layer="1"/>
+<wire x1="59.23" y1="-25.9" x2="59.23" y2="-28.795" width="0.53" layer="1"/>
+<wire x1="59.23" y1="-28.795" x2="58.925" y2="-29.1" width="0.53" layer="1"/>
 </signal>
 <signal name="+3V3" pcbpa-width="0.3" pcbpa-signal="dc" pcbpa-current="0.05" pcbpa-voltage="3.3">
 <contactref element="J3" pad="1"/>
@@ -4557,6 +5075,10 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <contactref element="D3" pad="2"/>
 <contactref element="D4" pad="2"/>
 <contactref element="J6" pad="19"/>
+<contactref element="D10" pad="2"/>
+<contactref element="D11" pad="2"/>
+<contactref element="R35" pad="2"/>
+<contactref element="R37" pad="2"/>
 <wire x1="69.5" y1="-31" x2="66.625" y2="-31" width="0.3" layer="16"/>
 <wire x1="66.625" y1="-31" x2="66.25" y2="-31.375" width="0.3" layer="16"/>
 <wire x1="66.25" y1="-31.375" x2="64.8125" y2="-32.8125" width="0.3" layer="16"/>
@@ -4582,11 +5104,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="57.875" y1="-38" x2="57.8125" y2="-38" width="0.3" layer="1"/>
 <wire x1="57.8125" y1="-38" x2="57.775" y2="-38.0375" width="0.3" layer="1"/>
 <wire x1="57.775" y1="-38.0375" x2="57.775" y2="-38.9" width="0.3" layer="1"/>
-<wire x1="69.5" y1="-31" x2="69.5" y2="-29.8125" width="0.3" layer="1"/>
-<wire x1="69.5" y1="-29.8125" x2="67.25" y2="-27.5625" width="0.3" layer="1"/>
-<wire x1="67.25" y1="-27.5625" x2="67.25" y2="-26.4375" width="0.3" layer="1"/>
-<wire x1="67.25" y1="-26.4375" x2="57.125" y2="-16.3125" width="0.3" layer="1"/>
-<wire x1="57.125" y1="-16.3125" x2="54.4375" y2="-16.3125" width="0.3" layer="1"/>
+<wire x1="59.6125" y1="-16.3125" x2="54.4375" y2="-16.3125" width="0.3" layer="1"/>
 <wire x1="54.4375" y1="-16.3125" x2="54.325" y2="-16.2" width="0.3" layer="1"/>
 <wire x1="54.325" y1="-16.2" x2="54.325" y2="-15.4" width="0.3" layer="1"/>
 <wire x1="54.325" y1="-15.4" x2="54.3125" y2="-15.375" width="0.3" layer="1"/>
@@ -4600,21 +5118,18 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="44.85" y1="-14" x2="43.5" y2="-14" width="0.3" layer="1"/>
 <wire x1="43.5" y1="-14" x2="39.3125" y2="-18.1875" width="0.3" layer="1"/>
 <wire x1="39.3125" y1="-18.1875" x2="39.3125" y2="-23" width="0.3" layer="1"/>
-<wire x1="39.3125" y1="-23" x2="39.3125" y2="-26.5" width="0.3" layer="16"/>
+<wire x1="39.3125" y1="-23" x2="39.3125" y2="-26.0975" width="0.3" layer="16"/>
+<wire x1="39.3125" y1="-26.0975" x2="38.91" y2="-26.5" width="0.3" layer="16"/>
 <wire x1="35.675" y1="-31.0063" x2="35.675" y2="-31.6" width="0.3" layer="1"/>
 <wire x1="35.8687" y1="-30.8125" x2="35.675" y2="-31.0063" width="0.3" layer="1"/>
 <wire x1="36.0625" y1="-30.8125" x2="35.8687" y2="-30.8125" width="0.3" layer="1"/>
-<wire x1="39.3125" y1="-27.5625" x2="36.0625" y2="-30.8125" width="0.3" layer="1"/>
-<wire x1="39.3125" y1="-26.5" x2="39.3125" y2="-27.5625" width="0.3" layer="1"/>
+<wire x1="38.91" y1="-27.965" x2="36.0625" y2="-30.8125" width="0.3" layer="1"/>
+<wire x1="38.91" y1="-26.5" x2="38.91" y2="-27.965" width="0.3" layer="1"/>
 <wire x1="39.3125" y1="-23" x2="37.8125" y2="-24.5" width="0.3" layer="1"/>
 <wire x1="37.8125" y1="-24.5" x2="28.5625" y2="-24.5" width="0.3" layer="1"/>
-<wire x1="28.5625" y1="-24.5" x2="26.625" y2="-26.4375" width="0.3" layer="16"/>
-<wire x1="26.625" y1="-26.4375" x2="26.625" y2="-29.25" width="0.3" layer="16"/>
-<wire x1="26.625" y1="-29.25" x2="26.175" y2="-29.7" width="0.3" layer="1"/>
-<wire x1="26.175" y1="-29.7" x2="26.175" y2="-30.5" width="0.3" layer="1"/>
-<wire x1="26.175" y1="-30.5" x2="24.5" y2="-30.5" width="0.3" layer="1"/>
-<wire x1="24.5" y1="-30.5" x2="24.4375" y2="-30.4375" width="0.3" layer="1"/>
-<wire x1="24.4375" y1="-30.4375" x2="24.125" y2="-30.4375" width="0.3" layer="1"/>
+<wire x1="27.6625" y1="-24.5" x2="26.225" y2="-25.9375" width="0.3" layer="16"/>
+<wire x1="26.175" y1="-29.25" x2="26.175" y2="-30.5" width="0.3" layer="1"/>
+<wire x1="26.1125" y1="-30.4375" x2="24.125" y2="-30.4375" width="0.3" layer="1"/>
 <wire x1="24.125" y1="-30.4375" x2="23.6875" y2="-30.875" width="0.3" layer="1"/>
 <wire x1="23.6875" y1="-30.875" x2="23.6875" y2="-32.3125" width="0.3" layer="1"/>
 <wire x1="23.6875" y1="-32.3125" x2="25.325" y2="-33.95" width="0.3" layer="1"/>
@@ -4629,29 +5144,45 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="34.5" y1="-34.5625" x2="34.5" y2="-34.75" width="0.3" layer="1"/>
 <wire x1="34.5" y1="-34.75" x2="34.8" y2="-35.05" width="0.3" layer="1"/>
 <wire x1="34.8" y1="-35.05" x2="35.5625" y2="-35.05" width="0.3" layer="1"/>
-<wire x1="33.5" y1="-35.5625" x2="33.5" y2="-36.25" width="0.3" layer="16"/>
-<wire x1="33.5" y1="-36.25" x2="27.875" y2="-41.875" width="0.3" layer="16"/>
-<wire x1="27.875" y1="-41.875" x2="27.6875" y2="-41.875" width="0.3" layer="16"/>
-<wire x1="27.6875" y1="-41.875" x2="31.375" y2="-45.5625" width="0.3" layer="1"/>
-<wire x1="31.375" y1="-45.5625" x2="32.625" y2="-45.5625" width="0.3" layer="1"/>
-<wire x1="32.625" y1="-45.5625" x2="33.0625" y2="-46" width="0.3" layer="1"/>
-<wire x1="33.0625" y1="-46" x2="33.0625" y2="-46.5" width="0.3" layer="1"/>
-<wire x1="33.0625" y1="-46.5" x2="31.625" y2="-47.9375" width="0.3" layer="1"/>
-<wire x1="31.625" y1="-47.9375" x2="26.2625" y2="-47.9375" width="0.3" layer="1"/>
-<wire x1="26.2625" y1="-47.9375" x2="25.43" y2="-48.77" width="0.3" layer="1"/>
 <via x="64.8125" y="-32.8125" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="64.4375" y="-29.5" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="60.6875" y="-35.1875" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="57.875" y="-38" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="39.3125" y="-23" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="39.3125" y="-26.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="38.91" y="-26.5" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="28.5625" y="-24.5" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="26.625" y="-29.25" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="26.125" y="-29.05" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="27.4375" y="-34.0625" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="28.75" y="-35.375" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="33.5" y="-35.5625" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="34.5" y="-34.5625" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="27.6875" y="-41.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="22.0625" y1="-33" x2="21.45" y2="-33" width="0.3" layer="1"/>
+<wire x1="22.1875" y1="-32.875" x2="22.0625" y2="-33" width="0.3" layer="1"/>
+<wire x1="22.1875" y1="-32.75" x2="22.1875" y2="-32.875" width="0.3" layer="1"/>
+<wire x1="22.625" y1="-32.3125" x2="22.1875" y2="-32.75" width="0.3" layer="1"/>
+<wire x1="23.6875" y1="-32.3125" x2="22.625" y2="-32.3125" width="0.3" layer="1"/>
+<wire x1="23.675" y1="-42.275" x2="23.175" y2="-42.275" width="0.3" layer="1"/>
+<wire x1="23.875" y1="-42.075" x2="23.675" y2="-42.275" width="0.3" layer="1"/>
+<wire x1="23.875" y1="-41.875" x2="23.875" y2="-42.075" width="0.3" layer="1"/>
+<wire x1="24.125" y1="-41.625" x2="23.875" y2="-41.875" width="0.3" layer="1"/>
+<wire x1="27.375" y1="-41.625" x2="24.125" y2="-41.625" width="0.3" layer="1"/>
+<wire x1="27.5625" y1="-41.8125" x2="27.375" y2="-41.625" width="0.3" layer="1"/>
+<wire x1="33.5" y1="-35.5625" x2="33.5" y2="-36.25" width="0.3" layer="16"/>
+<wire x1="33.5" y1="-36.25" x2="27.875" y2="-41.875" width="0.3" layer="16"/>
+<wire x1="27.875" y1="-41.875" x2="27.6875" y2="-41.875" width="0.3" layer="16"/>
+<wire x1="27.6875" y1="-41.875" x2="30.6875" y2="-44.875" width="0.3" layer="1"/>
+<wire x1="30.6875" y1="-44.875" x2="30.6875" y2="-45.5417" width="0.3" layer="1"/>
+<wire x1="30.6875" y1="-45.5417" x2="27.4592" y2="-48.77" width="0.3" layer="1"/>
+<wire x1="27.4592" y1="-48.77" x2="25.43" y2="-48.77" width="0.3" layer="1"/>
+<wire x1="63.35" y1="-36" x2="69.095" y2="-41.745" width="0.3" layer="1"/>
+<wire x1="69.095" y1="-41.745" x2="69.75" y2="-41.745" width="0.3" layer="1"/>
+<wire x1="28.5625" y1="-24.5" x2="27.6625" y2="-24.5" width="0.3" layer="16"/>
+<wire x1="26.225" y1="-25.9375" x2="26.225" y2="-29.05" width="0.3" layer="16"/>
+<wire x1="26.1125" y1="-30.4375" x2="26.175" y2="-30.5" width="0.3" layer="1"/>
+<wire x1="59.6125" y1="-16.3125" x2="69.3589" y2="-26.0589" width="0.3" layer="1"/>
+<wire x1="69.3589" y1="-30.8589" x2="69.5" y2="-31" width="0.3" layer="1"/>
+<wire x1="69.3589" y1="-26.0589" x2="69.3589" y2="-30.8589" width="0.3" layer="1"/>
 </signal>
 <signal name="I2C_SCL">
 <contactref element="U1" pad="36"/>
@@ -4661,8 +5192,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="68.3525" y1="-33.54" x2="65.875" y2="-31.0625" width="0.25" layer="1"/>
 <wire x1="65.875" y1="-31.0625" x2="65.875" y2="-30.55" width="0.25" layer="1"/>
 <wire x1="65.875" y1="-30.55" x2="65.325" y2="-30" width="0.25" layer="1"/>
-<wire x1="65.325" y1="-30" x2="65.98" y2="-29.345" width="0.25" layer="1"/>
-<wire x1="65.98" y1="-29.345" x2="65.98" y2="-27" width="0.25" layer="1"/>
+<wire x1="65.325" y1="-30" x2="65.325" y2="-27.255" width="0.254" layer="1"/>
+<wire x1="65.325" y1="-27.255" x2="65.58" y2="-27" width="0.254" layer="1"/>
 </signal>
 <signal name="I2C_SDA">
 <contactref element="U1" pad="33"/>
@@ -4672,7 +5203,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="65.325" y1="-31.9" x2="65.325" y2="-31.1375" width="0.25" layer="1"/>
 <wire x1="65.325" y1="-31.1375" x2="65.0625" y2="-30.875" width="0.25" layer="1"/>
 <wire x1="65.0625" y1="-30.875" x2="62.25" y2="-30.875" width="0.25" layer="1"/>
-<wire x1="62.25" y1="-30.875" x2="58.36" y2="-27" width="0.25" layer="16"/>
+<wire x1="62.25" y1="-30.875" x2="57.96" y2="-27" width="0.25" layer="16"/>
 <via x="62.25" y="-30.875" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
 <signal name="TACH_3V3_2">
@@ -4691,91 +5222,87 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="41.25" y1="-30.6875" x2="41.825" y2="-31.2625" width="0.25" layer="1"/>
 <wire x1="41.825" y1="-31.2625" x2="41.825" y2="-32" width="0.25" layer="1"/>
 <wire x1="41.25" y1="-30.6875" x2="41.8125" y2="-30.125" width="0.25" layer="1"/>
-<wire x1="41.8125" y1="-30.125" x2="41.8125" y2="-7.9875" width="0.25" layer="16"/>
-<wire x1="41.8125" y1="-7.9875" x2="48.2" y2="-1.6" width="0.25" layer="16"/>
 <via x="41.8125" y="-30.125" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="41.575" y1="-30.125" x2="41.8125" y2="-30.125" width="0.25" layer="16"/>
+<wire x1="41.8125" y1="-30.125" x2="41.509833" y2="-29.822333" width="0.254" layer="16"/>
+<wire x1="41.509833" y1="-29.822333" x2="41.509833" y2="-21.347667" width="0.254" layer="16"/>
+<wire x1="41.509833" y1="-21.347667" x2="41.9906" y2="-20.8669" width="0.254" layer="16"/>
+<wire x1="41.9906" y1="-20.8669" x2="41.9906" y2="-7.7975" width="0.254" layer="16"/>
+<wire x1="47.8" y1="-1.6" x2="47.8" y2="-1.9881" width="0.254" layer="16"/>
+<wire x1="47.8" y1="-1.9881" x2="41.9906" y2="-7.7975" width="0.254" layer="16"/>
 </signal>
 <signal name="V_FAN_B" pcbpa-width="0.5" pcbpa-signal="dc" pcbpa-current="0.16" pcbpa-voltage="12">
 <contactref element="F3" pad="2"/>
 <contactref element="J5" pad="2"/>
 <contactref element="C17" pad="1"/>
 <contactref element="C18" pad="1"/>
-<wire x1="61.54" y1="-47.5625" x2="61.54" y2="-47" width="0.5" layer="1"/>
-<wire x1="60.54" y1="-48.5625" x2="61.54" y2="-47.5625" width="0.5" layer="1"/>
-<wire x1="42.9375" y1="-48.5625" x2="60.54" y2="-48.5625" width="0.5" layer="1"/>
-<wire x1="42.625" y1="-48.25" x2="42.9375" y2="-48.5625" width="0.5" layer="1"/>
-<wire x1="42.625" y1="-47.8875" x2="42.625" y2="-48.25" width="0.5" layer="1"/>
-<wire x1="37.9375" y1="-43.2" x2="42.625" y2="-47.8875" width="0.5" layer="1"/>
-<wire x1="61.54" y1="-47" x2="61.5625" y2="-47" width="0.5" layer="1"/>
-<wire x1="61.5625" y1="-47" x2="61.5625" y2="-43.1875" width="0.5" layer="1"/>
-<wire x1="61.5625" y1="-43.1875" x2="61.05" y2="-42.675" width="0.5" layer="1"/>
-<wire x1="61.05" y1="-42.675" x2="61.05" y2="-41.4" width="0.5" layer="1"/>
-<wire x1="61.5625" y1="-43.1875" x2="63" y2="-43.1875" width="0.5" layer="1"/>
-<wire x1="63" y1="-43.1875" x2="63.9375" y2="-42.25" width="0.5" layer="1"/>
-<wire x1="63.9375" y1="-42.25" x2="63.9375" y2="-42.1875" width="0.5" layer="1"/>
-<wire x1="63.9375" y1="-42.1875" x2="64.725" y2="-41.4" width="0.5" layer="1"/>
+<wire x1="37.9375" y1="-42" x2="37.9375" y2="-45.4375" width="0.5" layer="1"/>
+<wire x1="37.9375" y1="-45.4375" x2="37.1875" y2="-46.1875" width="0.5" layer="1"/>
+<wire x1="37.1875" y1="-46.1875" x2="37.1875" y2="-48" width="0.5" layer="1"/>
+<wire x1="37.1875" y1="-48" x2="37.6875" y2="-48.5" width="0.5" layer="1"/>
+<wire x1="37.6875" y1="-48.5" x2="59.625" y2="-48.5" width="0.5" layer="1"/>
+<wire x1="59.625" y1="-48.5" x2="59.75" y2="-48.375" width="0.5" layer="1"/>
+<wire x1="59.75" y1="-48.375" x2="59.75" y2="-47" width="0.5" layer="1"/>
+<wire x1="59.75" y1="-47" x2="59.75" y2="-42.6875" width="0.5" layer="16"/>
+<wire x1="59.75" y1="-42.6875" x2="60.1875" y2="-42.25" width="0.5" layer="16"/>
+<wire x1="60.1875" y1="-42.25" x2="61.0375" y2="-41.4" width="0.5" layer="1"/>
+<wire x1="61.0375" y1="-41.4" x2="61.05" y2="-41.4" width="0.5" layer="1"/>
+<wire x1="61.05" y1="-41.4" x2="61.05" y2="-42.3625" width="0.5" layer="1"/>
+<wire x1="61.05" y1="-42.3625" x2="61.6875" y2="-43" width="0.5" layer="1"/>
+<wire x1="61.6875" y1="-43" x2="63.125" y2="-43" width="0.5" layer="1"/>
+<wire x1="63.125" y1="-43" x2="64.725" y2="-41.4" width="0.5" layer="1"/>
+<via x="60.1875" y="-42.25" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
 <signal name="V_FAN_A" pcbpa-width="0.5" pcbpa-signal="dc" pcbpa-current="0.16" pcbpa-voltage="12">
 <contactref element="F2" pad="2"/>
 <contactref element="J4" pad="2"/>
 <contactref element="C15" pad="1"/>
 <contactref element="C16" pad="1"/>
-<wire x1="37.9375" y1="-38.9" x2="43.5875" y2="-38.9" width="0.5" layer="1"/>
-<wire x1="43.5875" y1="-38.9" x2="45.125" y2="-40.4375" width="0.5" layer="1"/>
-<wire x1="45.125" y1="-40.4375" x2="46.0625" y2="-41.375" width="0.5" layer="1"/>
-<wire x1="46.0625" y1="-41.375" x2="46.05" y2="-41.4" width="0.5" layer="1"/>
-<wire x1="45.125" y1="-40.4375" x2="45.6875" y2="-39.875" width="0.5" layer="1"/>
-<wire x1="45.6875" y1="-39.875" x2="48.25" y2="-39.875" width="0.5" layer="1"/>
-<wire x1="48.25" y1="-39.875" x2="49.75" y2="-41.375" width="0.5" layer="1"/>
-<wire x1="49.75" y1="-41.375" x2="49.725" y2="-41.4" width="0.5" layer="1"/>
-<wire x1="46.05" y1="-41.4" x2="46.05" y2="-44.925" width="0.5" layer="1"/>
-<wire x1="46.05" y1="-44.925" x2="46.54" y2="-45.415" width="0.5" layer="1"/>
-<wire x1="46.54" y1="-45.415" x2="46.54" y2="-47" width="0.5" layer="1"/>
+<wire x1="37.9375" y1="-37.8" x2="38.375" y2="-38.2375" width="0.5" layer="1"/>
+<wire x1="38.375" y1="-38.2375" x2="38.375" y2="-38.375" width="0.5" layer="1"/>
+<wire x1="38.375" y1="-38.375" x2="38.75" y2="-38.75" width="0.5" layer="1"/>
+<wire x1="38.75" y1="-38.75" x2="38.875" y2="-38.75" width="0.5" layer="1"/>
+<wire x1="38.875" y1="-38.75" x2="41.5" y2="-41.375" width="0.5" layer="1"/>
+<wire x1="41.5" y1="-41.375" x2="46.0625" y2="-41.375" width="0.5" layer="1"/>
+<wire x1="46.0625" y1="-41.375" x2="46.0625" y2="-41.3875" width="0.5" layer="1"/>
+<wire x1="46.0625" y1="-41.3875" x2="46.05" y2="-41.4" width="0.5" layer="1"/>
+<wire x1="46.05" y1="-41.4" x2="46.05" y2="-40.1375" width="0.5" layer="1"/>
+<wire x1="46.05" y1="-40.1375" x2="46.25" y2="-39.9375" width="0.5" layer="1"/>
+<wire x1="46.25" y1="-39.9375" x2="48.2625" y2="-39.9375" width="0.5" layer="1"/>
+<wire x1="48.2625" y1="-39.9375" x2="49.725" y2="-41.4" width="0.5" layer="1"/>
+<wire x1="41.5" y1="-41.375" x2="41.25" y2="-41.625" width="0.5" layer="1"/>
+<wire x1="41.25" y1="-41.625" x2="41.25" y2="-47" width="0.5" layer="1"/>
 </signal>
 <signal name="TACH_RAW_2">
 <contactref element="R13" pad="2"/>
 <contactref element="R14" pad="1"/>
-<contactref element="J5" pad="3"/>
+<contactref element="J4" pad="6"/>
 <wire x1="37.325" y1="-31.6" x2="39.1" y2="-31.6" width="0.25" layer="1"/>
 <wire x1="39.1" y1="-31.6" x2="39.5" y2="-32" width="0.25" layer="1"/>
 <wire x1="39.5" y1="-32" x2="40.175" y2="-32" width="0.25" layer="1"/>
 <wire x1="40.175" y1="-32" x2="40.175" y2="-32.7375" width="0.25" layer="1"/>
-<wire x1="40.175" y1="-32.7375" x2="40.5625" y2="-33.125" width="0.25" layer="1"/>
-<wire x1="40.5625" y1="-33.125" x2="42.8125" y2="-33.125" width="0.25" layer="1"/>
-<wire x1="42.8125" y1="-33.125" x2="44.875" y2="-35.1875" width="0.25" layer="1"/>
-<wire x1="44.875" y1="-35.1875" x2="44.875" y2="-36" width="0.25" layer="1"/>
-<wire x1="44.875" y1="-36" x2="47.8125" y2="-38.9375" width="0.25" layer="1"/>
-<wire x1="47.8125" y1="-38.9375" x2="56.8125" y2="-38.9375" width="0.25" layer="1"/>
-<wire x1="56.8125" y1="-38.9375" x2="63.625" y2="-45.75" width="0.25" layer="16"/>
-<wire x1="63.625" y1="-45.75" x2="63.875" y2="-45.75" width="0.25" layer="16"/>
-<wire x1="63.875" y1="-45.75" x2="64.08" y2="-45.955" width="0.25" layer="16"/>
-<wire x1="64.08" y1="-45.955" x2="64.08" y2="-47" width="0.25" layer="16"/>
-<via x="56.8125" y="-38.9375" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="40.175" y1="-32.7375" x2="40.625" y2="-33.1875" width="0.25" layer="1"/>
+<wire x1="40.625" y1="-33.1875" x2="42.75" y2="-33.1875" width="0.25" layer="1"/>
+<wire x1="42.75" y1="-33.1875" x2="44.5625" y2="-35" width="0.25" layer="1"/>
+<wire x1="44.5625" y1="-35" x2="44.5625" y2="-38.0625" width="0.25" layer="1"/>
+<wire x1="44.5625" y1="-38.0625" x2="45.6875" y2="-39.1875" width="0.25" layer="1"/>
+<wire x1="45.6875" y1="-39.1875" x2="46.875" y2="-39.1875" width="0.25" layer="1"/>
+<wire x1="46.875" y1="-39.1875" x2="48.75" y2="-41.0625" width="0.25" layer="16"/>
+<via x="46.875" y="-39.1875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="48.75" y1="-41.0625" x2="48.75" y2="-44.5" width="0.254" layer="16"/>
+<wire x1="48.75" y1="-44.5" x2="51.25" y2="-47" width="0.254" layer="16"/>
 </signal>
 <signal name="PWM_5V_2">
 <contactref element="R6" pad="2"/>
-<contactref element="J5" pad="4"/>
-<wire x1="47.325" y1="-35.5" x2="46.9375" y2="-35.1125" width="0.25" layer="1"/>
-<wire x1="46.9375" y1="-35.1125" x2="46.9375" y2="-35.0625" width="0.25" layer="1"/>
-<wire x1="46.9375" y1="-35.0625" x2="46.8125" y2="-34.9375" width="0.25" layer="1"/>
-<wire x1="46.8125" y1="-34.9375" x2="46.625" y2="-34.9375" width="0.25" layer="1"/>
-<wire x1="46.625" y1="-34.9375" x2="46.4375" y2="-34.9375" width="0.2" layer="1"/>
-<wire x1="46.4375" y1="-34.9375" x2="46" y2="-34.5" width="0.2" layer="1"/>
-<wire x1="46" y1="-34.5" x2="45.75" y2="-34.5" width="0.2" layer="1"/>
-<wire x1="45.75" y1="-34.5" x2="46.4375" y2="-34.5" width="0.25" layer="16"/>
-<wire x1="46.4375" y1="-34.5" x2="47.75" y2="-33.1875" width="0.25" layer="16"/>
-<wire x1="47.75" y1="-33.1875" x2="48.0625" y2="-32.875" width="0.2" layer="16"/>
-<wire x1="48.0625" y1="-32.875" x2="48.0625" y2="-32.5625" width="0.2" layer="16"/>
-<wire x1="48.0625" y1="-32.5625" x2="48.375" y2="-32.25" width="0.2" layer="16"/>
-<wire x1="48.375" y1="-32.25" x2="49" y2="-32.25" width="0.2" layer="16"/>
-<wire x1="49" y1="-32.25" x2="49.125" y2="-32.375" width="0.2" layer="16"/>
-<wire x1="49.125" y1="-32.375" x2="55" y2="-38.25" width="0.25" layer="16"/>
-<wire x1="55" y1="-38.25" x2="57.1875" y2="-38.25" width="0.25" layer="16"/>
-<wire x1="57.1875" y1="-38.25" x2="62.8125" y2="-43.875" width="0.25" layer="16"/>
-<wire x1="62.8125" y1="-43.875" x2="64.8125" y2="-43.875" width="0.25" layer="16"/>
-<wire x1="64.8125" y1="-43.875" x2="66.62" y2="-45.6825" width="0.25" layer="16"/>
-<wire x1="66.62" y1="-45.6825" x2="66.62" y2="-47" width="0.25" layer="16"/>
-<via x="45.75" y="-34.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<contactref element="J4" pad="5"/>
+<wire x1="47.325" y1="-35.5" x2="48.125" y2="-35.5" width="0.25" layer="1"/>
+<via x="48.125" y="-35.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="48.125" y1="-35.5" x2="48.125" y2="-36.9375" width="0.25" layer="16"/>
+<wire x1="48.125" y1="-36.9375" x2="46.25" y2="-38.8125" width="0.25" layer="16"/>
+<wire x1="46.25" y1="-38.8125" x2="46.25" y2="-42.5" width="0.25" layer="16"/>
+<wire x1="46.25" y1="-42.5" x2="47.9375" y2="-44.1875" width="0.25" layer="16"/>
+<wire x1="47.9375" y1="-44.1875" x2="47.9375" y2="-46.1875" width="0.25" layer="16"/>
+<wire x1="47.9375" y1="-46.1875" x2="48.75" y2="-47" width="0.25" layer="16"/>
 </signal>
 <signal name="Net-_R4-Pad1_">
 <contactref element="R4" pad="1"/>
@@ -4793,12 +5320,20 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 </signal>
 <signal name="PWM_5V_1">
 <contactref element="R4" pad="2"/>
-<contactref element="J4" pad="4"/>
-<wire x1="47.325" y1="-31.5" x2="48.6875" y2="-32.875" width="0.25" layer="1"/>
-<wire x1="48.6875" y1="-32.875" x2="48.6875" y2="-42.75" width="0.25" layer="16"/>
-<wire x1="48.6875" y1="-42.75" x2="51.62" y2="-45.6825" width="0.25" layer="16"/>
-<wire x1="51.62" y1="-45.6825" x2="51.62" y2="-47" width="0.25" layer="16"/>
-<via x="48.6875" y="-32.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<contactref element="J4" pad="3"/>
+<wire x1="47.325" y1="-31.5" x2="47.325" y2="-31.5125" width="0.25" layer="1"/>
+<wire x1="47.325" y1="-31.5125" x2="48.1875" y2="-32.375" width="0.25" layer="1"/>
+<wire x1="48.1875" y1="-32.375" x2="48.1875" y2="-33.875" width="0.25" layer="16"/>
+<wire x1="48.1875" y1="-33.875" x2="46.25" y2="-35.8125" width="0.25" layer="16"/>
+<via x="48.1875" y="-32.375" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="46.25" y1="-35.9375" x2="46.25" y2="-37.1875" width="0.25" layer="16"/>
+<wire x1="46.25" y1="-37.1875" x2="43.6875" y2="-39.75" width="0.25" layer="16"/>
+<wire x1="43.6875" y1="-39.75" x2="42.8125" y2="-40.625" width="0.25" layer="1"/>
+<wire x1="42.8125" y1="-40.625" x2="43.75" y2="-41.5625" width="0.25" layer="16"/>
+<wire x1="43.75" y1="-41.5625" x2="43.75" y2="-47" width="0.25" layer="16"/>
+<wire x1="46.25" y1="-35.9375" x2="46.25" y2="-35.8125" width="0.25" layer="16"/>
+<via x="43.6875" y="-39.75" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="42.8125" y="-40.625" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
 <signal name="Net-_Q2-D_">
 <contactref element="R22" pad="1"/>
@@ -4828,53 +5363,51 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="46.375" y1="-31.125" x2="48.25" y2="-31.125" width="0.25" layer="16"/>
 <wire x1="48.25" y1="-31.125" x2="48.315" y2="-31.06" width="0.25" layer="1"/>
 <wire x1="48.315" y1="-31.06" x2="50.525" y2="-31.06" width="0.25" layer="1"/>
-<wire x1="45.6875" y1="-30.4375" x2="45.6875" y2="-28.8125" width="0.25" layer="16"/>
-<wire x1="45.6875" y1="-28.8125" x2="44.375" y2="-27.5" width="0.25" layer="16"/>
-<wire x1="44.375" y1="-27.5" x2="44.375" y2="-11" width="0.25" layer="16"/>
-<wire x1="44.375" y1="-11" x2="43.125" y2="-9.75" width="0.25" layer="16"/>
 <wire x1="43.125" y1="-9.75" x2="43.125" y2="-7.625" width="0.25" layer="16"/>
-<wire x1="43.125" y1="-7.625" x2="43.12" y2="-1.6" width="0.25" layer="1"/>
 <via x="45.6875" y="-30.4375" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="48.25" y="-31.125" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="43.125" y="-7.625" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="43.125" y1="-9.75" x2="44.033" y2="-10.658" width="0.254" layer="16"/>
+<wire x1="44.033" y1="-10.658" x2="44.033" y2="-27.758667" width="0.254" layer="16"/>
+<wire x1="44.033" y1="-27.758667" x2="44.725" y2="-28.450667" width="0.254" layer="16"/>
+<wire x1="44.725" y1="-28.450667" x2="44.725" y2="-29.475" width="0.254" layer="16"/>
+<wire x1="44.725" y1="-29.475" x2="45.6875" y2="-30.4375" width="0.254" layer="16"/>
+<wire x1="42.72" y1="-1.6" x2="43.125" y2="-2.005" width="0.254" layer="1"/>
+<wire x1="43.125" y1="-2.005" x2="43.125" y2="-7.625" width="0.254" layer="1"/>
 </signal>
 <signal name="TACH_RAW_1">
 <contactref element="R11" pad="2"/>
 <contactref element="R12" pad="1"/>
-<contactref element="J4" pad="3"/>
-<wire x1="27.825" y1="-30.5" x2="29.6375" y2="-28.6875" width="0.25" layer="1"/>
-<wire x1="29.6375" y1="-28.6875" x2="32.125" y2="-28.6875" width="0.25" layer="1"/>
-<wire x1="32.125" y1="-28.6875" x2="32.5625" y2="-29.125" width="0.25" layer="1"/>
-<wire x1="32.5625" y1="-29.125" x2="32.5625" y2="-30.0625" width="0.25" layer="1"/>
-<wire x1="32.5625" y1="-30.0625" x2="32.5" y2="-30.125" width="0.25" layer="1"/>
-<wire x1="30.675" y1="-31.6" x2="30.675" y2="-32" width="0.25" layer="1"/>
-<wire x1="31.025" y1="-31.25" x2="30.675" y2="-31.6" width="0.25" layer="1"/>
-<wire x1="31.375" y1="-31.25" x2="31.025" y2="-31.25" width="0.25" layer="1"/>
-<wire x1="32.5" y1="-30.125" x2="31.375" y2="-31.25" width="0.25" layer="1"/>
-<wire x1="32.5" y1="-30.125" x2="34.75" y2="-32.375" width="0.25" layer="1"/>
-<wire x1="34.75" y1="-32.375" x2="35.1875" y2="-32.375" width="0.25" layer="16"/>
-<wire x1="35.1875" y1="-32.375" x2="48.5625" y2="-45.75" width="0.25" layer="16"/>
-<wire x1="48.5625" y1="-45.75" x2="48.875" y2="-45.75" width="0.25" layer="16"/>
-<wire x1="48.875" y1="-45.75" x2="49.08" y2="-45.955" width="0.25" layer="16"/>
-<wire x1="49.08" y1="-45.955" x2="49.08" y2="-47" width="0.25" layer="16"/>
-<via x="34.75" y="-32.375" extent="1-16" drill="0.3" diameter="0.5"/>
+<contactref element="J4" pad="4"/>
+<wire x1="27.825" y1="-30.5" x2="29.575" y2="-28.75" width="0.25" layer="1"/>
+<wire x1="29.575" y1="-28.75" x2="32.125" y2="-28.75" width="0.25" layer="1"/>
+<wire x1="32.125" y1="-28.75" x2="32.5" y2="-29.125" width="0.25" layer="1"/>
+<wire x1="32.5" y1="-29.125" x2="32.5" y2="-30.0625" width="0.25" layer="1"/>
+<wire x1="30.675" y1="-31.5688" x2="30.675" y2="-32" width="0.25" layer="1"/>
+<wire x1="30.9937" y1="-31.25" x2="30.675" y2="-31.5688" width="0.25" layer="1"/>
+<wire x1="31.3125" y1="-31.25" x2="30.9937" y2="-31.25" width="0.25" layer="1"/>
+<wire x1="32.5" y1="-30.0625" x2="31.3125" y2="-31.25" width="0.25" layer="1"/>
+<via x="34.8125" y="-32.375" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="32.5" y1="-30.0625" x2="34.8125" y2="-32.375" width="0.254" layer="1"/>
+<wire x1="34.8125" y1="-32.375" x2="35.4178" y2="-32.375" width="0.254" layer="16"/>
+<wire x1="35.4178" y1="-32.375" x2="42.3792" y2="-39.3363" width="0.254" layer="16"/>
+<wire x1="42.3792" y1="-39.3363" x2="46.9192" y2="-43.8763" width="0.254" layer="16"/>
+<wire x1="46.9192" y1="-43.8763" x2="46.9192" y2="-46.3308" width="0.254" layer="16"/>
+<wire x1="46.9192" y1="-46.3308" x2="46.25" y2="-47" width="0.254" layer="16"/>
 </signal>
 <signal name="PWM_3V3_2">
 <contactref element="U1" pad="27"/>
 <contactref element="U4" pad="5"/>
 <contactref element="R5" pad="1"/>
-<wire x1="50.525" y1="-34.87" x2="47.995" y2="-34.87" width="0.25" layer="1"/>
-<wire x1="47.995" y1="-34.87" x2="47.5" y2="-34.375" width="0.25" layer="1"/>
-<wire x1="47.5" y1="-34.375" x2="46.5625" y2="-34.375" width="0.25" layer="1"/>
-<wire x1="46.5625" y1="-34.375" x2="46.4375" y2="-34.25" width="0.25" layer="1"/>
-<wire x1="46.4375" y1="-34.25" x2="46.1875" y2="-34" width="0.2" layer="1"/>
-<wire x1="46.1875" y1="-34" x2="46.125" y2="-34" width="0.2" layer="1"/>
-<wire x1="46.125" y1="-34" x2="46.0625" y2="-33.9375" width="0.2" layer="1"/>
-<wire x1="46.0625" y1="-33.9375" x2="46.0625" y2="-33.8875" width="0.2" layer="1"/>
-<wire x1="46.0625" y1="-33.8875" x2="45.8687" y2="-33.6938" width="0.2" layer="1"/>
-<wire x1="45.8687" y1="-33.6938" x2="45.675" y2="-33.5" width="0.25" layer="1"/>
-<wire x1="45.675" y1="-33.5" x2="43.12" y2="-30.945" width="0.25" layer="1"/>
-<wire x1="43.12" y1="-30.945" x2="43.12" y2="-27" width="0.25" layer="1"/>
+<wire x1="48.7308" y1="-34.4344" x2="45.9206" y2="-34.4344" width="0.254" layer="1"/>
+<wire x1="45.5706" y1="-32.7068" x2="42.72" y2="-29.8562" width="0.254" layer="1"/>
+<wire x1="42.72" y1="-29.8562" x2="42.72" y2="-27" width="0.254" layer="1"/>
+<wire x1="48.7308" y1="-34.4344" x2="50.0894" y2="-34.4344" width="0.254" layer="1"/>
+<wire x1="50.0894" y1="-34.4344" x2="50.525" y2="-34.87" width="0.254" layer="1"/>
+<wire x1="45.675" y1="-33.5" x2="45.675" y2="-34.1888" width="0.254" layer="1"/>
+<wire x1="45.675" y1="-34.1888" x2="45.9206" y2="-34.4344" width="0.254" layer="1"/>
+<wire x1="45.675" y1="-33.5" x2="45.675" y2="-32.8112" width="0.254" layer="1"/>
+<wire x1="45.675" y1="-32.8112" x2="45.5706" y2="-32.7068" width="0.254" layer="1"/>
 </signal>
 <signal name="Net-_R6-Pad1_">
 <contactref element="U4" pad="6"/>
@@ -4890,30 +5423,23 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <contactref element="R20" pad="1"/>
 <contactref element="R19" pad="1"/>
 <wire x1="9.475" y1="-35.35" x2="9.475" y2="-37.25" width="0.25" layer="1"/>
-<wire x1="9.475" y1="-35.35" x2="9.8125" y2="-35.0125" width="0.25" layer="1"/>
-<wire x1="9.8125" y1="-35.0125" x2="9.8125" y2="-34.875" width="0.25" layer="1"/>
-<wire x1="9.8125" y1="-34.875" x2="10.75" y2="-33.9375" width="0.25" layer="1"/>
-<wire x1="10.75" y1="-33.9375" x2="24.5625" y2="-33.9375" width="0.25" layer="1"/>
-<wire x1="24.5625" y1="-33.9375" x2="25.375" y2="-34.75" width="0.25" layer="1"/>
-<wire x1="25.375" y1="-34.75" x2="28.375" y2="-34.75" width="0.25" layer="1"/>
-<wire x1="28.375" y1="-34.75" x2="29.125" y2="-34.75" width="0.2" layer="1"/>
-<wire x1="29.125" y1="-34.75" x2="29.8125" y2="-34.75" width="0.25" layer="1"/>
-<wire x1="29.8125" y1="-34.75" x2="30.1875" y2="-34.75" width="0.2" layer="1"/>
-<wire x1="30.1875" y1="-34.75" x2="30.375" y2="-34.9375" width="0.2" layer="1"/>
-<wire x1="30.375" y1="-34.9375" x2="30.5" y2="-34.9375" width="0.2" layer="1"/>
-<wire x1="30.5" y1="-34.9375" x2="33.125" y2="-34.9375" width="0.25" layer="1"/>
-<wire x1="33.125" y1="-34.9375" x2="33.875" y2="-34.9375" width="0.2" layer="1"/>
-<wire x1="33.875" y1="-34.9375" x2="33.9375" y2="-34.9375" width="0.25" layer="1"/>
-<wire x1="33.9375" y1="-34.9375" x2="34.75" y2="-35.75" width="0.25" layer="1"/>
-<wire x1="34.75" y1="-35.75" x2="43.1875" y2="-35.75" width="0.25" layer="1"/>
-<wire x1="43.1875" y1="-35.75" x2="47.1875" y2="-31.75" width="0.25" layer="16"/>
-<wire x1="47.1875" y1="-31.75" x2="47.8125" y2="-31.75" width="0.25" layer="16"/>
-<wire x1="47.8125" y1="-31.75" x2="48.5625" y2="-31.75" width="0.2" layer="16"/>
-<wire x1="48.5625" y1="-31.75" x2="48.875" y2="-31.4375" width="0.2" layer="16"/>
-<wire x1="48.875" y1="-31.4375" x2="49" y2="-31.3125" width="0.25" layer="16"/>
-<wire x1="49" y1="-31.3125" x2="49" y2="-27.8" width="0.25" layer="16"/>
-<wire x1="49" y1="-27.8" x2="48.2" y2="-27" width="0.25" layer="16"/>
-<via x="43.1875" y="-35.75" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="9.475" y1="-35.35" x2="9.475" y2="-34.5875" width="0.25" layer="1"/>
+<wire x1="9.475" y1="-34.5875" x2="10.0625" y2="-34" width="0.25" layer="1"/>
+<wire x1="10.0625" y1="-34" x2="24.6875" y2="-34" width="0.25" layer="1"/>
+<wire x1="24.6875" y1="-34" x2="25.4375" y2="-34.75" width="0.25" layer="1"/>
+<wire x1="25.4375" y1="-34.75" x2="30.25" y2="-34.75" width="0.25" layer="1"/>
+<wire x1="30.25" y1="-34.75" x2="30.4375" y2="-34.9375" width="0.25" layer="1"/>
+<wire x1="30.4375" y1="-34.9375" x2="34" y2="-34.9375" width="0.25" layer="1"/>
+<wire x1="34" y1="-34.9375" x2="34.75" y2="-35.6875" width="0.25" layer="1"/>
+<wire x1="34.75" y1="-35.6875" x2="41.875" y2="-35.6875" width="0.25" layer="1"/>
+<wire x1="41.875" y1="-35.6875" x2="42.875" y2="-34.6875" width="0.25" layer="1"/>
+<wire x1="42.875" y1="-34.6875" x2="43.375" y2="-34.6875" width="0.25" layer="1"/>
+<wire x1="43.375" y1="-34.6875" x2="46.3125" y2="-31.75" width="0.25" layer="16"/>
+<wire x1="46.3125" y1="-31.75" x2="48.5" y2="-31.75" width="0.25" layer="16"/>
+<wire x1="48.5" y1="-31.75" x2="49" y2="-31.25" width="0.25" layer="16"/>
+<wire x1="49" y1="-31.25" x2="49" y2="-27.8" width="0.25" layer="16"/>
+<wire x1="49" y1="-27.8" x2="47.8" y2="-27" width="0.25" layer="16"/>
+<via x="43.375" y="-34.6875" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
 <signal name="Net-_Q2-G_">
 <contactref element="R20" pad="2"/>
@@ -4940,18 +5466,24 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="32.325" y1="-32.7375" x2="32.325" y2="-32" width="0.25" layer="1"/>
 <wire x1="32.325" y1="-32" x2="32.325" y2="-31.2375" width="0.25" layer="1"/>
 <wire x1="32.325" y1="-31.2375" x2="32.5" y2="-31.0625" width="0.25" layer="1"/>
-<wire x1="32.5" y1="-31.0625" x2="34.25" y2="-29.3125" width="0.25" layer="16"/>
-<wire x1="34.25" y1="-29.3125" x2="34.25" y2="-18.125" width="0.25" layer="16"/>
-<wire x1="34.25" y1="-18.125" x2="50.74" y2="-1.6" width="0.25" layer="1"/>
+<wire x1="32.5" y1="-31.0625" x2="33.947" y2="-29.6155" width="0.25" layer="16"/>
+<wire x1="33.947" y1="-29.6155" x2="33.95" y2="-29.6125" width="0.25" layer="16"/>
+<wire x1="34.249609" y1="-18.225195" x2="34.249609" y2="-18.15" width="0.25" layer="1"/>
+<wire x1="34.249609" y1="-18.15" x2="50.34" y2="-2.059609" width="0.25" layer="1"/>
+<wire x1="50.34" y1="-2.059609" x2="50.34" y2="-1.6" width="0.25" layer="1"/>
 <via x="32.5" y="-31.0625" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="34.25" y="-18.125" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="34.249609" y="-18.225195" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="34.249609" y1="-18.225195" x2="33.9" y2="-18.574804" width="0.254" layer="16"/>
+<wire x1="33.9" y1="-18.574804" x2="33.9" y2="-27.8" width="0.254" layer="16"/>
+<wire x1="33.9" y1="-27.8" x2="34.354" y2="-28.254" width="0.254" layer="16"/>
+<wire x1="34.354" y1="-28.254" x2="34.354" y2="-29.2085" width="0.254" layer="16"/>
+<wire x1="34.354" y1="-29.2085" x2="33.95" y2="-29.6125" width="0.254" layer="16"/>
 </signal>
 <signal name="STATUS_LED">
 <contactref element="U1" pad="24"/>
 <contactref element="R26" pad="1"/>
-<wire x1="35.5" y1="-27" x2="35.5" y2="-28.3125" width="0.25" layer="1"/>
-<wire x1="35.5" y1="-28.3125" x2="35.025" y2="-28.7875" width="0.25" layer="1"/>
-<wire x1="35.025" y1="-28.7875" x2="35.025" y2="-29.6" width="0.25" layer="1"/>
+<wire x1="35.1" y1="-27" x2="35.1" y2="-29.525" width="0.254" layer="1"/>
+<wire x1="35.1" y1="-29.525" x2="35.025" y2="-29.6" width="0.254" layer="1"/>
 </signal>
 <signal name="Net-_D9-A_">
 <contactref element="R26" pad="2"/>
@@ -4968,9 +5500,10 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="GPIO36">
 <contactref element="U1" pad="3"/>
 <contactref element="J6" pad="1"/>
-<wire x1="65.98" y1="-1.6" x2="54.5625" y2="-13.0175" width="0.25" layer="16"/>
-<wire x1="54.5625" y1="-13.0175" x2="54.5625" y2="-30.4375" width="0.25" layer="16"/>
-<wire x1="54.5625" y1="-30.4375" x2="53.5625" y2="-31.4375" width="0.25" layer="16"/>
+<wire x1="65.58" y1="-1.6" x2="65.58" y2="-2" width="0.25" layer="16"/>
+<wire x1="65.58" y1="-2" x2="54.15" y2="-13.43" width="0.25" layer="16"/>
+<wire x1="54.15" y1="-13.43" x2="54.15" y2="-30.85" width="0.25" layer="16"/>
+<wire x1="54.15" y1="-30.85" x2="53.5625" y2="-31.4375" width="0.25" layer="16"/>
 <wire x1="53.5625" y1="-31.4375" x2="53.5625" y2="-35.125" width="0.25" layer="16"/>
 <wire x1="53.5625" y1="-35.125" x2="53.5625" y2="-37.75" width="0.25" layer="1"/>
 <wire x1="53.5625" y1="-37.75" x2="53.5625" y2="-47.9375" width="0.25" layer="16"/>
@@ -4986,7 +5519,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="GPIO39">
 <contactref element="U1" pad="4"/>
 <contactref element="J6" pad="2"/>
-<wire x1="63.44" y1="-1.6" x2="62.1025" y2="-2.9375" width="0.25" layer="1"/>
+<wire x1="63.04" y1="-1.6" x2="62.1025" y2="-2.9375" width="0.25" layer="1"/>
 <wire x1="62.1025" y1="-2.9375" x2="55.4375" y2="-2.9375" width="0.25" layer="1"/>
 <wire x1="55.4375" y1="-2.9375" x2="48.5" y2="-2.9375" width="0.25" layer="16"/>
 <wire x1="48.5" y1="-2.9375" x2="43.8125" y2="-2.9375" width="0.25" layer="1"/>
@@ -5005,7 +5538,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="GPIO0">
 <contactref element="U1" pad="25"/>
 <contactref element="J6" pad="11"/>
-<wire x1="38.04" y1="-27" x2="20.75" y2="-44.3125" width="0.25" layer="16"/>
+<wire x1="37.64" y1="-27" x2="37.64" y2="-27.4005" width="0.25" layer="16"/>
+<wire x1="37.64" y1="-27.4005" x2="20.75" y2="-44.3125" width="0.25" layer="16"/>
 <wire x1="20.75" y1="-44.3125" x2="20.5" y2="-44.3125" width="0.25" layer="1"/>
 <wire x1="20.5" y1="-44.3125" x2="19.0625" y2="-45.75" width="0.25" layer="1"/>
 <wire x1="19.0625" y1="-45.75" x2="19.0625" y2="-49.3125" width="0.25" layer="1"/>
@@ -5017,39 +5551,41 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="UART_TXD">
 <contactref element="U1" pad="35"/>
 <contactref element="J6" pad="18"/>
-<wire x1="63.44" y1="-27" x2="61.3125" y2="-29.1275" width="0.25" layer="1"/>
-<wire x1="61.3125" y1="-29.1275" x2="61.3125" y2="-33.625" width="0.25" layer="1"/>
-<wire x1="61.3125" y1="-33.625" x2="58.5625" y2="-36.375" width="0.25" layer="1"/>
-<wire x1="58.5625" y1="-36.375" x2="58.5625" y2="-39.4375" width="0.25" layer="1"/>
-<wire x1="58.5625" y1="-39.4375" x2="54.125" y2="-43.875" width="0.25" layer="1"/>
-<wire x1="54.125" y1="-43.875" x2="48.6875" y2="-43.875" width="0.25" layer="1"/>
-<wire x1="48.6875" y1="-43.875" x2="47.3125" y2="-45.25" width="0.25" layer="1"/>
-<wire x1="47.3125" y1="-45.25" x2="47.3125" y2="-45.4375" width="0.25" layer="1"/>
-<wire x1="47.3125" y1="-45.4375" x2="46.875" y2="-45" width="0.25" layer="16"/>
-<wire x1="46.875" y1="-45" x2="24.12" y2="-45" width="0.25" layer="16"/>
-<wire x1="24.12" y1="-45" x2="22.89" y2="-46.23" width="0.25" layer="16"/>
-<via x="47.3125" y="-45.4375" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="62.875" y1="-29.5" x2="62.875" y2="-31.125" width="0.25" layer="16"/>
+<wire x1="62.875" y1="-31.125" x2="54.1875" y2="-39.8125" width="0.25" layer="16"/>
+<wire x1="54.1875" y1="-39.8125" x2="54.1875" y2="-44.375" width="0.25" layer="16"/>
+<wire x1="54.1875" y1="-44.375" x2="42" y2="-44.375" width="0.25" layer="1"/>
+<wire x1="42" y1="-44.375" x2="41.375" y2="-45" width="0.25" layer="16"/>
+<wire x1="41.375" y1="-45" x2="29.9375" y2="-45" width="0.25" layer="16"/>
+<wire x1="29.9375" y1="-45" x2="24.12" y2="-45" width="0.25" layer="1"/>
+<wire x1="24.12" y1="-45" x2="22.89" y2="-46.23" width="0.25" layer="1"/>
+<via x="54.1875" y="-44.375" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="42" y="-44.375" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="29.9375" y="-45" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="63.04" y1="-27" x2="63.04" y2="-29.335" width="0.254" layer="16"/>
+<wire x1="63.04" y1="-29.335" x2="62.875" y2="-29.5" width="0.254" layer="16"/>
 </signal>
 <signal name="UART_RXD">
 <contactref element="U1" pad="34"/>
 <contactref element="J6" pad="17"/>
-<wire x1="60.9" y1="-27" x2="64.125" y2="-30.225" width="0.25" layer="16"/>
-<wire x1="64.125" y1="-30.225" x2="64.125" y2="-43.1875" width="0.25" layer="16"/>
-<wire x1="64.125" y1="-43.1875" x2="62.8125" y2="-44.5" width="0.25" layer="1"/>
-<wire x1="62.8125" y1="-44.5" x2="62.8125" y2="-47.6875" width="0.25" layer="1"/>
-<wire x1="62.8125" y1="-47.6875" x2="61.25" y2="-49.25" width="0.25" layer="1"/>
-<wire x1="61.25" y1="-49.25" x2="26.6875" y2="-49.25" width="0.25" layer="1"/>
-<wire x1="26.6875" y1="-49.25" x2="26.625" y2="-49.3125" width="0.25" layer="1"/>
-<wire x1="26.625" y1="-49.3125" x2="26" y2="-49.9375" width="0.2" layer="1"/>
-<wire x1="26" y1="-49.9375" x2="25.9375" y2="-50" width="0.25" layer="1"/>
-<wire x1="25.9375" y1="-50" x2="24.12" y2="-50" width="0.25" layer="1"/>
+<wire x1="61.3125" y1="-29.625" x2="61.3125" y2="-33.5625" width="0.25" layer="1"/>
+<wire x1="61.3125" y1="-33.5625" x2="61.3125" y2="-36.1875" width="0.25" layer="16"/>
+<wire x1="61.3125" y1="-36.1875" x2="54.9375" y2="-42.5625" width="0.25" layer="16"/>
+<wire x1="54.9375" y1="-42.5625" x2="54.9375" y2="-48" width="0.25" layer="16"/>
+<wire x1="54.9375" y1="-48" x2="53.6875" y2="-49.25" width="0.25" layer="16"/>
+<wire x1="53.6875" y1="-49.25" x2="26.625" y2="-49.25" width="0.25" layer="1"/>
+<wire x1="26.625" y1="-49.25" x2="25.875" y2="-50" width="0.25" layer="1"/>
+<wire x1="25.875" y1="-50" x2="24.12" y2="-50" width="0.25" layer="1"/>
 <wire x1="24.12" y1="-50" x2="22.89" y2="-48.77" width="0.25" layer="1"/>
-<via x="64.125" y="-43.1875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="61.3125" y="-33.5625" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="53.6875" y="-49.25" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="61.3125" y1="-29.625" x2="61.3125" y2="-27.8125" width="0.254" layer="1"/>
+<wire x1="61.3125" y1="-27.8125" x2="60.5" y2="-27" width="0.254" layer="1"/>
 </signal>
 <signal name="GPIO4">
 <contactref element="U1" pad="26"/>
 <contactref element="J6" pad="12"/>
-<wire x1="40.58" y1="-27" x2="35.8925" y2="-31.6875" width="0.25" layer="16"/>
+<wire x1="40.18" y1="-27" x2="35.8925" y2="-31.6875" width="0.25" layer="16"/>
 <wire x1="35.8925" y1="-31.6875" x2="34.3125" y2="-31.6875" width="0.25" layer="16"/>
 <wire x1="34.3125" y1="-31.6875" x2="21" y2="-45" width="0.25" layer="16"/>
 <wire x1="21" y1="-45" x2="16.5" y2="-45" width="0.25" layer="16"/>
@@ -5058,7 +5594,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="GPIO12">
 <contactref element="U1" pad="13"/>
 <contactref element="J6" pad="8"/>
-<wire x1="40.58" y1="-1.6" x2="24.1175" y2="-18.0625" width="0.25" layer="16"/>
+<wire x1="40.18" y1="-1.6" x2="24.1175" y2="-18.0625" width="0.25" layer="16"/>
 <wire x1="24.1175" y1="-18.0625" x2="21.5625" y2="-18.0625" width="0.25" layer="16"/>
 <wire x1="21.5625" y1="-18.0625" x2="13.9375" y2="-25.6875" width="0.25" layer="16"/>
 <wire x1="13.9375" y1="-25.6875" x2="13.9375" y2="-36.0625" width="0.25" layer="16"/>
@@ -5071,8 +5607,7 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="GPIO13">
 <contactref element="U1" pad="15"/>
 <contactref element="J6" pad="9"/>
-<wire x1="35.5" y1="-1.6" x2="35.5" y2="-3.375" width="0.25" layer="16"/>
-<wire x1="35.5" y1="-3.375" x2="11.625" y2="-27.25" width="0.25" layer="16"/>
+<wire x1="35.1" y1="-1.6" x2="35.1" y2="-3.775" width="0.25" layer="16"/>
 <wire x1="11.625" y1="-27.25" x2="11.625" y2="-37.3125" width="0.25" layer="16"/>
 <wire x1="11.625" y1="-37.3125" x2="11.625" y2="-37.6875" width="0.2" layer="16"/>
 <wire x1="11.625" y1="-37.6875" x2="11.8125" y2="-37.875" width="0.2" layer="16"/>
@@ -5083,11 +5618,13 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="8.9375" y1="-49.3125" x2="9.625" y2="-50" width="0.25" layer="16"/>
 <wire x1="9.625" y1="-50" x2="11.5" y2="-50" width="0.25" layer="16"/>
 <wire x1="11.5" y1="-50" x2="12.73" y2="-48.77" width="0.25" layer="16"/>
+<wire x1="11.625" y1="-27.25" x2="35.1" y2="-3.775" width="0.25" layer="16"/>
 </signal>
 <signal name="GPIO15">
 <contactref element="U1" pad="23"/>
 <contactref element="J6" pad="10"/>
-<wire x1="32.96" y1="-27" x2="30.1475" y2="-29.8125" width="0.25" layer="16"/>
+<wire x1="32.56" y1="-27" x2="32.56" y2="-27.4" width="0.25" layer="16"/>
+<wire x1="32.56" y1="-27.4" x2="30.1475" y2="-29.8125" width="0.25" layer="16"/>
 <wire x1="30.1475" y1="-29.8125" x2="29.8125" y2="-29.8125" width="0.25" layer="16"/>
 <wire x1="29.8125" y1="-29.8125" x2="26.75" y2="-32.875" width="0.25" layer="16"/>
 <wire x1="26.75" y1="-32.875" x2="26.75" y2="-33.375" width="0.25" layer="16"/>
@@ -5098,51 +5635,38 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <signal name="GPIO19">
 <contactref element="U1" pad="31"/>
 <contactref element="J6" pad="15"/>
-<wire x1="53.28" y1="-27" x2="53.28" y2="-29.4075" width="0.25" layer="1"/>
-<wire x1="53.28" y1="-29.4075" x2="52.875" y2="-29.8125" width="0.25" layer="1"/>
+<wire x1="52.88" y1="-27" x2="52.88" y2="-29.8075" width="0.25" layer="1"/>
 <wire x1="52.875" y1="-29.8125" x2="52.875" y2="-37.0625" width="0.25" layer="1"/>
 <wire x1="52.875" y1="-37.0625" x2="52.875" y2="-47.6875" width="0.25" layer="16"/>
 <wire x1="52.875" y1="-47.6875" x2="50.5625" y2="-50" width="0.25" layer="16"/>
 <wire x1="50.5625" y1="-50" x2="21.58" y2="-50" width="0.25" layer="16"/>
 <wire x1="21.58" y1="-50" x2="20.35" y2="-48.77" width="0.25" layer="16"/>
 <via x="52.875" y="-37.0625" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="52.875" y1="-29.8125" x2="52.88" y2="-29.8075" width="0.25" layer="1"/>
 </signal>
 <signal name="GPIO23">
 <contactref element="U1" pad="37"/>
 <contactref element="J6" pad="16"/>
-<wire x1="68.52" y1="-27" x2="66.7075" y2="-28.8125" width="0.25" layer="16"/>
-<wire x1="66.7075" y1="-28.8125" x2="65.3125" y2="-28.8125" width="0.25" layer="16"/>
-<wire x1="65.3125" y1="-28.8125" x2="63.5625" y2="-28.8125" width="0.25" layer="1"/>
-<wire x1="63.5625" y1="-28.8125" x2="62.75" y2="-29.625" width="0.25" layer="1"/>
-<wire x1="62.75" y1="-29.625" x2="62.75" y2="-29.9375" width="0.25" layer="1"/>
-<wire x1="62.75" y1="-29.9375" x2="62.875" y2="-30.0625" width="0.25" layer="16"/>
-<wire x1="62.875" y1="-30.0625" x2="62.875" y2="-30.4375" width="0.25" layer="16"/>
-<wire x1="62.875" y1="-30.4375" x2="62.875" y2="-31.3125" width="0.2" layer="16"/>
-<wire x1="62.875" y1="-31.3125" x2="62.875" y2="-36.75" width="0.25" layer="16"/>
-<wire x1="62.875" y1="-36.75" x2="59.75" y2="-39.875" width="0.25" layer="16"/>
-<wire x1="59.75" y1="-39.875" x2="54.0625" y2="-45.5625" width="0.25" layer="1"/>
-<wire x1="54.0625" y1="-45.5625" x2="51.0625" y2="-45.5625" width="0.25" layer="1"/>
-<wire x1="51.0625" y1="-45.5625" x2="50.375" y2="-46.25" width="0.25" layer="1"/>
-<wire x1="50.375" y1="-46.25" x2="50.375" y2="-47.625" width="0.25" layer="16"/>
-<wire x1="50.375" y1="-47.625" x2="49.5625" y2="-48.4375" width="0.25" layer="16"/>
-<wire x1="49.5625" y1="-48.4375" x2="34.5625" y2="-48.4375" width="0.25" layer="16"/>
-<wire x1="34.5625" y1="-48.4375" x2="32.375" y2="-46.25" width="0.25" layer="16"/>
-<wire x1="32.375" y1="-46.25" x2="27.1875" y2="-46.25" width="0.25" layer="1"/>
-<wire x1="27.1875" y1="-46.25" x2="26.625" y2="-45.6875" width="0.25" layer="1"/>
-<wire x1="26.625" y1="-45.6875" x2="26" y2="-45.0625" width="0.2" layer="1"/>
-<wire x1="26" y1="-45.0625" x2="25.9375" y2="-45" width="0.25" layer="1"/>
-<wire x1="25.9375" y1="-45" x2="21.58" y2="-45" width="0.25" layer="1"/>
-<wire x1="21.58" y1="-45" x2="20.35" y2="-46.23" width="0.25" layer="1"/>
-<via x="65.3125" y="-28.8125" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="62.75" y="-29.9375" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="59.75" y="-39.875" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="50.375" y="-46.25" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="32.375" y="-46.25" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="68.12" y1="-27" x2="66.645" y2="-28.875" width="0.25" layer="16"/>
+<wire x1="66.645" y1="-28.875" x2="64.1875" y2="-28.875" width="0.25" layer="16"/>
+<wire x1="64.1875" y1="-28.875" x2="63.375" y2="-29.6875" width="0.25" layer="16"/>
+<wire x1="63.375" y1="-29.6875" x2="63.375" y2="-34.8125" width="0.25" layer="16"/>
+<wire x1="63.375" y1="-34.8125" x2="58.6875" y2="-39.5" width="0.25" layer="16"/>
+<wire x1="58.6875" y1="-39.5" x2="58.6875" y2="-45.75" width="0.25" layer="16"/>
+<wire x1="58.6875" y1="-45.75" x2="42" y2="-45.75" width="0.25" layer="1"/>
+<wire x1="42" y1="-45.75" x2="29.8125" y2="-45.75" width="0.25" layer="16"/>
+<wire x1="29.8125" y1="-45.75" x2="28.9375" y2="-44.875" width="0.25" layer="16"/>
+<wire x1="28.9375" y1="-44.875" x2="28.9375" y2="-44.375" width="0.25" layer="16"/>
+<wire x1="28.9375" y1="-44.375" x2="22.205" y2="-44.375" width="0.25" layer="1"/>
+<wire x1="22.205" y1="-44.375" x2="20.35" y2="-46.23" width="0.25" layer="1"/>
+<via x="58.6875" y="-45.75" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="42" y="-45.75" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="28.9375" y="-44.375" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
 <signal name="GPIO33">
 <contactref element="U1" pad="8"/>
 <contactref element="J6" pad="6"/>
-<wire x1="53.28" y1="-1.6" x2="45.0675" y2="-9.8125" width="0.25" layer="1"/>
+<wire x1="52.88" y1="-1.6" x2="45.0675" y2="-9.8125" width="0.25" layer="1"/>
 <wire x1="45.0675" y1="-9.8125" x2="43.5" y2="-9.8125" width="0.25" layer="1"/>
 <wire x1="43.5" y1="-9.8125" x2="31.9375" y2="-21.375" width="0.25" layer="1"/>
 <wire x1="31.9375" y1="-21.375" x2="16.5625" y2="-21.375" width="0.25" layer="1"/>
@@ -5152,22 +5676,23 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="7.65" y1="-40.6625" x2="7.65" y2="-46.23" width="0.25" layer="16"/>
 <via x="16.5625" y="-21.375" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
-<signal name="GPIO34">
+<signal name="TACH_3V3_3">
 <contactref element="U1" pad="5"/>
 <contactref element="J6" pad="3"/>
-<wire x1="60.9" y1="-1.6" x2="47.375" y2="-15.125" width="0.25" layer="16"/>
+<contactref element="C21" pad="2"/>
+<contactref element="D10" pad="3"/>
+<contactref element="R36" pad="2"/>
+<wire x1="60.5" y1="-1.6" x2="60.5" y2="-2" width="0.25" layer="16"/>
+<wire x1="60.5" y1="-2" x2="47.375" y2="-15.125" width="0.25" layer="16"/>
 <wire x1="47.375" y1="-15.125" x2="45.875" y2="-15.125" width="0.25" layer="1"/>
-<wire x1="45.875" y1="-15.125" x2="43.8125" y2="-15.125" width="0.2" layer="1"/>
+<wire x1="45.875" y1="-15.125" x2="43.8125" y2="-15.125" width="0.254" layer="1"/>
 <wire x1="43.8125" y1="-15.125" x2="43.3125" y2="-15.125" width="0.25" layer="1"/>
 <wire x1="43.3125" y1="-15.125" x2="41" y2="-17.4375" width="0.25" layer="1"/>
 <wire x1="41" y1="-17.4375" x2="34" y2="-17.4375" width="0.25" layer="16"/>
 <wire x1="34" y1="-17.4375" x2="32.4375" y2="-19" width="0.25" layer="16"/>
-<wire x1="32.4375" y1="-19" x2="32.4375" y2="-23.375" width="0.25" layer="16"/>
-<wire x1="32.4375" y1="-23.375" x2="32.4375" y2="-24.25" width="0.2" layer="16"/>
-<wire x1="32.4375" y1="-24.25" x2="32.4375" y2="-25.75" width="0.25" layer="16"/>
-<wire x1="32.4375" y1="-25.75" x2="31.6875" y2="-26.5" width="0.25" layer="16"/>
-<wire x1="31.6875" y1="-26.5" x2="31.6875" y2="-27.5" width="0.25" layer="16"/>
-<wire x1="31.6875" y1="-27.5" x2="29.9375" y2="-29.25" width="0.25" layer="16"/>
+<wire x1="32.4375" y1="-25.35" x2="31.2875" y2="-26.5" width="0.25" layer="16"/>
+<wire x1="31.2875" y1="-26.5" x2="31.2875" y2="-27.9" width="0.25" layer="16"/>
+<wire x1="31.2875" y1="-27.9" x2="29.9375" y2="-29.25" width="0.25" layer="16"/>
 <wire x1="29.9375" y1="-29.25" x2="28.6875" y2="-29.25" width="0.25" layer="16"/>
 <wire x1="28.6875" y1="-29.25" x2="21.1875" y2="-36.75" width="0.25" layer="16"/>
 <wire x1="21.1875" y1="-36.75" x2="21.1875" y2="-36.875" width="0.25" layer="16"/>
@@ -5186,11 +5711,47 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="47.375" y="-15.125" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="41" y="-17.4375" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="21.1875" y="-36.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="17.6875" y1="-39.625" x2="18.8125" y2="-40.75" width="0.25" layer="1"/>
+<wire x1="18.8125" y1="-40.75" x2="20.375" y2="-40.75" width="0.25" layer="1"/>
+<wire x1="20.375" y1="-40.75" x2="21.25" y2="-39.875" width="0.25" layer="16"/>
+<wire x1="21.25" y1="-39.875" x2="21.65" y2="-40.275" width="0.25" layer="1"/>
+<wire x1="21.65" y1="-40.275" x2="22.225" y2="-40.275" width="0.25" layer="1"/>
+<wire x1="23.5" y1="-34.5625" x2="24.0625" y2="-35.125" width="0.25" layer="16"/>
+<wire x1="24.0625" y1="-35.125" x2="27.1875" y2="-38.25" width="0.25" layer="1"/>
+<wire x1="27.1875" y1="-38.25" x2="27.875" y2="-38.25" width="0.25" layer="1"/>
+<wire x1="27.875" y1="-38.25" x2="28.3125" y2="-38.6875" width="0.25" layer="1"/>
+<wire x1="28.3125" y1="-38.6875" x2="27.0625" y2="-39.9375" width="0.25" layer="16"/>
+<wire x1="27.0625" y1="-39.9375" x2="27.0625" y2="-42.3125" width="0.25" layer="16"/>
+<wire x1="27.0625" y1="-42.3125" x2="27.1875" y2="-42.4375" width="0.25" layer="16"/>
+<wire x1="27.1875" y1="-42.4375" x2="27.125" y2="-42.5" width="0.25" layer="1"/>
+<wire x1="27.125" y1="-42.5" x2="26.3" y2="-42.5" width="0.25" layer="1"/>
+<wire x1="11.4375" y1="-49.3125" x2="12.625" y2="-50.5" width="0.25" layer="1"/>
+<wire x1="12.625" y1="-50.5" x2="21.3125" y2="-50.5" width="0.25" layer="1"/>
+<wire x1="21.3125" y1="-50.5" x2="21.375" y2="-50.5625" width="0.25" layer="16"/>
+<wire x1="21.375" y1="-50.5625" x2="53.25" y2="-50.5625" width="0.25" layer="16"/>
+<wire x1="53.25" y1="-50.5625" x2="56.0625" y2="-47.75" width="0.25" layer="16"/>
+<wire x1="56.0625" y1="-47.75" x2="56.0625" y2="-44.5" width="0.25" layer="16"/>
+<wire x1="56.0625" y1="-44.5" x2="55.8" y2="-44.2375" width="0.25" layer="1"/>
+<wire x1="55.8" y1="-44.2375" x2="55.8" y2="-43.6" width="0.25" layer="1"/>
+<via x="20.375" y="-40.75" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="21.25" y="-39.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="24.0625" y="-35.125" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="28.3125" y="-38.6875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="27.1875" y="-42.4375" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="21.3125" y="-50.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="56.0625" y="-44.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="17.6875" y1="-39.625" x2="17.6875" y2="-39.5" width="0.25" layer="1"/>
+<wire x1="17.6875" y1="-39.5" x2="17.8125" y2="-39.375" width="0.25" layer="1"/>
+<wire x1="23.5" y1="-34.5625" x2="23.375" y2="-34.5625" width="0.25" layer="16"/>
+<wire x1="32.4375" y1="-25.35" x2="32.4375" y2="-19" width="0.254" layer="16"/>
 </signal>
-<signal name="GPIO35">
+<signal name="TACH_3V3_4">
 <contactref element="U1" pad="6"/>
 <contactref element="J6" pad="4"/>
-<wire x1="58.36" y1="-1.6" x2="54.96" y2="-5" width="0.25" layer="16"/>
+<contactref element="C22" pad="2"/>
+<contactref element="D11" pad="3"/>
+<contactref element="R38" pad="2"/>
+<wire x1="57.96" y1="-1.6" x2="54.96" y2="-5" width="0.25" layer="16"/>
 <wire x1="54.96" y1="-5" x2="46.4375" y2="-5" width="0.25" layer="16"/>
 <wire x1="46.4375" y1="-5" x2="46.4375" y2="-5.1875" width="0.25" layer="1"/>
 <wire x1="46.4375" y1="-5.1875" x2="43.9375" y2="-7.6875" width="0.25" layer="1"/>
@@ -5208,6 +5769,32 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <via x="46.4375" y="-5" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="20.5" y="-20.625" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="14.625" y="-28.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="14.75" y1="-28.5" x2="17.25" y2="-31" width="0.25" layer="16"/>
+<wire x1="17.25" y1="-31" x2="17.3125" y2="-31" width="0.25" layer="16"/>
+<wire x1="17.3125" y1="-31" x2="17.8125" y2="-31" width="0.25" layer="16"/>
+<wire x1="17.8125" y1="-31" x2="20.5" y2="-31" width="0.25" layer="1"/>
+<wire x1="20.5" y1="-31" x2="20.5" y2="-28.8" width="0.25" layer="1"/>
+<wire x1="17.3125" y1="-31" x2="17.3125" y2="-38.3125" width="0.25" layer="16"/>
+<wire x1="17.3125" y1="-38.3125" x2="19.125" y2="-40.125" width="0.25" layer="16"/>
+<wire x1="19.125" y1="-40.125" x2="20.625" y2="-40.125" width="0.25" layer="1"/>
+<wire x1="20.625" y1="-40.125" x2="21.6875" y2="-41.1875" width="0.25" layer="1"/>
+<wire x1="21.6875" y1="-41.1875" x2="23.875" y2="-41.1875" width="0.25" layer="1"/>
+<wire x1="23.875" y1="-41.1875" x2="23.9375" y2="-41.125" width="0.25" layer="1"/>
+<wire x1="23.9375" y1="-41.125" x2="28.25" y2="-41.125" width="0.25" layer="1"/>
+<wire x1="28.25" y1="-41.125" x2="31.1875" y2="-44.0625" width="0.25" layer="1"/>
+<wire x1="31.1875" y1="-44.0625" x2="37.125" y2="-44.0625" width="0.25" layer="1"/>
+<wire x1="37.125" y1="-44.0625" x2="41.5" y2="-39.6875" width="0.25" layer="16"/>
+<wire x1="41.5" y1="-39.6875" x2="42.25" y2="-39.6875" width="0.25" layer="1"/>
+<wire x1="42.25" y1="-39.6875" x2="43.1875" y2="-38.75" width="0.25" layer="1"/>
+<wire x1="43.1875" y1="-38.75" x2="45.3125" y2="-36.625" width="0.25" layer="16"/>
+<wire x1="45.3125" y1="-36.625" x2="45.4" y2="-36.7125" width="0.25" layer="1"/>
+<wire x1="45.4" y1="-36.7125" x2="45.4" y2="-37.5" width="0.25" layer="1"/>
+<via x="17.8125" y="-31" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="19.125" y="-40.125" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="37.125" y="-44.0625" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="41.5" y="-39.6875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="43.1875" y="-38.75" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="45.3125" y="-36.625" extent="1-16" drill="0.3" diameter="0.5"/>
 </signal>
 <signal name="VBUS_USB" pcbpa-signal="dc" pcbpa-current="1.5" pcbpa-voltage="5">
 <contactref element="F1" pad="1"/>
@@ -5262,40 +5849,60 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <contactref element="JP1" pad="1"/>
 <contactref element="U1" pad="19"/>
 <wire x1="6.04" y1="-2.5" x2="7.3" y2="-1.25" width="0.8" layer="1"/>
-<wire x1="7.3" y1="-1.25" x2="24.9" y2="-1.25" width="0.8" layer="1"/>
-<wire x1="24.9" y1="-1.25" x2="25.34" y2="-1.6" width="0.8" layer="1"/>
+<wire x1="7.3" y1="-1.25" x2="24.5" y2="-1.25" width="0.8" layer="1"/>
+<wire x1="24.5" y1="-1.25" x2="24.94" y2="-1.6" width="0.8" layer="1"/>
 </signal>
-<signal name="GPIO17">
+<signal name="PWM_3V3_3">
 <contactref element="U1" pad="28"/>
 <contactref element="J6" pad="13"/>
-<wire x1="45.66" y1="-27" x2="43.8125" y2="-28.875" width="0.25" layer="1"/>
-<wire x1="43.8125" y1="-28.875" x2="43.8125" y2="-29.0625" width="0.25" layer="16"/>
-<wire x1="43.8125" y1="-29.0625" x2="40.1875" y2="-32.6875" width="0.25" layer="16"/>
-<wire x1="40.1875" y1="-32.6875" x2="40.1875" y2="-36.4375" width="0.25" layer="16"/>
-<wire x1="40.1875" y1="-36.4375" x2="30.9375" y2="-36.4375" width="0.25" layer="1"/>
-<wire x1="30.9375" y1="-36.4375" x2="21.625" y2="-45.75" width="0.25" layer="16"/>
-<wire x1="21.625" y1="-45.75" x2="21.625" y2="-48.25" width="0.25" layer="16"/>
-<wire x1="21.625" y1="-48.25" x2="21.625" y2="-49.25" width="0.25" layer="1"/>
-<wire x1="21.625" y1="-49.25" x2="20.875" y2="-50" width="0.25" layer="1"/>
-<wire x1="20.875" y1="-50" x2="19.5625" y2="-50" width="0.25" layer="1"/>
-<wire x1="19.5625" y1="-50" x2="19.4375" y2="-49.875" width="0.25" layer="1"/>
-<wire x1="19.4375" y1="-49.875" x2="18.915" y2="-49.875" width="0.25" layer="16"/>
+<contactref element="R31" pad="2"/>
+<contactref element="U4" pad="9"/>
+<wire x1="55.475" y1="-36.14" x2="56.735" y2="-36.14" width="0.25" layer="1"/>
+<wire x1="56.735" y1="-36.14" x2="57" y2="-35.875" width="0.25" layer="1"/>
+<wire x1="56.7" y1="-35.875" x2="56.7" y2="-26.075" width="0.25" layer="16"/>
+<wire x1="56.7" y1="-26.075" x2="55.1875" y2="-24.5625" width="0.25" layer="16"/>
+<wire x1="45.26" y1="-27" x2="45.26" y2="-27.0275" width="0.25" layer="1"/>
+<wire x1="45.26" y1="-27.0275" x2="43.75" y2="-28.9375" width="0.25" layer="1"/>
+<wire x1="43.75" y1="-28.9375" x2="43.75" y2="-29.25" width="0.25" layer="16"/>
+<wire x1="43.75" y1="-29.25" x2="40.25" y2="-32.75" width="0.25" layer="16"/>
+<wire x1="40.25" y1="-32.75" x2="40.25" y2="-36.1875" width="0.25" layer="16"/>
+<wire x1="40.25" y1="-36.1875" x2="40.5" y2="-36.4375" width="0.25" layer="16"/>
+<wire x1="40.5" y1="-36.4375" x2="40.64" y2="-36.5775" width="0.25" layer="1"/>
+<wire x1="40.64" y1="-36.5775" x2="40.64" y2="-37.3" width="0.25" layer="1"/>
+<wire x1="40.64" y1="-37.3" x2="39.05" y2="-37.3" width="0.25" layer="1"/>
+<wire x1="39.05" y1="-37.3" x2="39" y2="-37.25" width="0.25" layer="1"/>
+<wire x1="39" y1="-37.25" x2="35.1875" y2="-37.25" width="0.25" layer="16"/>
+<wire x1="35.1875" y1="-37.25" x2="27.4375" y2="-45" width="0.25" layer="16"/>
+<wire x1="27.4375" y1="-45" x2="22.4375" y2="-45" width="0.25" layer="16"/>
+<wire x1="22.4375" y1="-45" x2="21.625" y2="-45.8125" width="0.25" layer="16"/>
+<wire x1="21.625" y1="-45.8125" x2="21.625" y2="-49.1875" width="0.25" layer="16"/>
+<wire x1="21.625" y1="-49.1875" x2="20.8125" y2="-50" width="0.25" layer="1"/>
+<wire x1="20.8125" y1="-50" x2="19.5" y2="-50" width="0.25" layer="1"/>
+<wire x1="19.5" y1="-50" x2="19.375" y2="-49.875" width="0.25" layer="1"/>
+<wire x1="19.375" y1="-49.875" x2="18.915" y2="-49.875" width="0.25" layer="16"/>
 <wire x1="18.915" y1="-49.875" x2="17.81" y2="-48.77" width="0.25" layer="16"/>
-<via x="43.8125" y="-28.875" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="40.1875" y="-36.4375" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="30.9375" y="-36.4375" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="21.625" y="-48.25" extent="1-16" drill="0.3" diameter="0.5"/>
-<via x="19.4375" y="-49.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="57" y="-35.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="55.1875" y="-24.5625" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="47" y="-24.563477" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="43.75" y="-28.9375" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="40.5" y="-36.4375" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="39" y="-37.25" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="21.625" y="-49.1875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="19.375" y="-49.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="57" y1="-35.875" x2="56.7" y2="-35.875" width="0.25" layer="16"/>
+<wire x1="55.1875" y1="-24.5625" x2="48.0996" y2="-24.5625" width="0.25" layer="1"/>
+<wire x1="48.0996" y1="-24.5625" x2="47.000977" y2="-24.5625" width="0.254" layer="1"/>
+<wire x1="47.000977" y1="-24.5625" x2="47" y2="-24.563477" width="0.254" layer="1"/>
+<wire x1="45.26" y1="-27" x2="45.26" y2="-26.303477" width="0.254" layer="16"/>
+<wire x1="45.26" y1="-26.303477" x2="47" y2="-24.563477" width="0.254" layer="16"/>
 </signal>
-<signal name="GPIO18">
+<signal name="PWM_3V3_4">
 <contactref element="U1" pad="30"/>
 <contactref element="J6" pad="14"/>
-<wire x1="50.74" y1="-27" x2="49.49" y2="-25.75" width="0.25" layer="16"/>
-<wire x1="49.49" y1="-25.75" x2="47.6875" y2="-25.75" width="0.25" layer="16"/>
-<wire x1="47.6875" y1="-25.75" x2="46.9375" y2="-26.5" width="0.25" layer="16"/>
-<wire x1="46.9375" y1="-26.5" x2="46.9375" y2="-27.5" width="0.25" layer="16"/>
-<wire x1="46.9375" y1="-27.5" x2="45.8125" y2="-28.625" width="0.25" layer="1"/>
-<wire x1="45.8125" y1="-28.625" x2="45.25" y2="-28.625" width="0.25" layer="1"/>
+<contactref element="R33" pad="2"/>
+<contactref element="U4" pad="12"/>
+<wire x1="46.5375" y1="-27.4" x2="45.3125" y2="-28.625" width="0.25" layer="1"/>
+<wire x1="45.3125" y1="-28.625" x2="45.25" y2="-28.625" width="0.25" layer="1"/>
 <wire x1="45.25" y1="-28.625" x2="43.8125" y2="-30.0625" width="0.25" layer="1"/>
 <wire x1="43.8125" y1="-30.0625" x2="40.875" y2="-33" width="0.25" layer="16"/>
 <wire x1="40.875" y1="-33" x2="40.875" y2="-34.875" width="0.25" layer="16"/>
@@ -5307,41 +5914,63 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="21.1875" y1="-43.6875" x2="20.3525" y2="-43.6875" width="0.2" layer="1"/>
 <wire x1="20.3525" y1="-43.6875" x2="20.3012" y2="-43.7387" width="0.2" layer="1"/>
 <wire x1="20.3012" y1="-43.7387" x2="17.81" y2="-46.23" width="0.25" layer="1"/>
-<via x="46.9375" y="-27.5" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="46.5375" y="-27.4" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="43.8125" y="-30.0625" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="40.875" y="-34.875" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="36.8125" y="-34.9375" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="26.8125" y="-43.6875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="55.475" y1="-32.33" x2="54.205" y2="-32.33" width="0.25" layer="1"/>
+<wire x1="54.205" y1="-32.33" x2="53.5" y2="-31.625" width="0.25" layer="1"/>
+<wire x1="53.5" y1="-31.625" x2="53.5" y2="-30.625" width="0.25" layer="1"/>
+<wire x1="41" y1="-34.875" x2="42" y2="-35.875" width="0.25" layer="16"/>
+<wire x1="42" y1="-35.875" x2="42.5625" y2="-35.875" width="0.25" layer="16"/>
+<wire x1="42.5625" y1="-35.875" x2="42.7375" y2="-35.7" width="0.25" layer="1"/>
+<wire x1="42.7375" y1="-35.7" x2="43.5" y2="-35.7" width="0.25" layer="1"/>
+<via x="53.5" y="-30.625" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="42.5625" y="-35.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="53.5" y1="-30.625" x2="50.34" y2="-27.465" width="0.254" layer="16"/>
+<wire x1="50.34" y1="-27.465" x2="50.34" y2="-27" width="0.254" layer="16"/>
+<wire x1="46.5375" y1="-27.4" x2="46.5375" y2="-26.5875" width="0.25" layer="16"/>
+<wire x1="46.5375" y1="-26.5875" x2="47.3125" y2="-25.8125" width="0.25" layer="16"/>
+<wire x1="47.3125" y1="-25.8125" x2="49.1525" y2="-25.8125" width="0.25" layer="16"/>
+<wire x1="49.1525" y1="-25.8125" x2="50.34" y2="-27" width="0.25" layer="16"/>
 </signal>
 <signal name="GPIO27">
 <contactref element="U1" pad="11"/>
 <contactref element="J6" pad="7"/>
-<wire x1="45.66" y1="-1.6" x2="45.66" y2="-3.4025" width="0.25" layer="16"/>
-<wire x1="45.66" y1="-3.4025" x2="22.1875" y2="-26.875" width="0.25" layer="16"/>
-<wire x1="22.1875" y1="-26.875" x2="15.6875" y2="-33.375" width="0.25" layer="1"/>
-<wire x1="15.6875" y1="-33.375" x2="10.5" y2="-33.375" width="0.25" layer="1"/>
-<wire x1="10.5" y1="-33.375" x2="9.4375" y2="-34.4375" width="0.25" layer="1"/>
-<wire x1="9.4375" y1="-34.4375" x2="9.0625" y2="-34.4375" width="0.25" layer="1"/>
-<wire x1="9.0625" y1="-34.4375" x2="6.375" y2="-37.125" width="0.25" layer="1"/>
-<wire x1="6.375" y1="-37.125" x2="6.375" y2="-49.25" width="0.25" layer="1"/>
-<wire x1="6.375" y1="-49.25" x2="7.125" y2="-50" width="0.25" layer="1"/>
-<wire x1="7.125" y1="-50" x2="8.96" y2="-50" width="0.25" layer="1"/>
+<wire x1="45.307" y1="-1.6" x2="45.30702" y2="-3.21798" width="0.25" layer="16"/>
+<wire x1="45.30702" y1="-3.21798" x2="45.30702" y2="-3.51798" width="0.25" layer="16"/>
+<wire x1="22.125" y1="-27" x2="21.125" y2="-28" width="0.25" layer="1"/>
+<wire x1="21.125" y1="-28" x2="19.875" y2="-28" width="0.25" layer="1"/>
+<wire x1="19.875" y1="-28" x2="14.5625" y2="-33.3125" width="0.25" layer="1"/>
+<wire x1="14.5625" y1="-33.3125" x2="14.5625" y2="-37.6875" width="0.25" layer="16"/>
+<wire x1="14.5625" y1="-37.6875" x2="7.0625" y2="-45.1875" width="0.25" layer="1"/>
+<wire x1="7.0625" y1="-45.1875" x2="7" y2="-45.1875" width="0.25" layer="1"/>
+<wire x1="7" y1="-45.1875" x2="6.4375" y2="-45.75" width="0.25" layer="1"/>
+<wire x1="6.4375" y1="-45.75" x2="6.4375" y2="-49.25" width="0.25" layer="1"/>
+<wire x1="6.4375" y1="-49.25" x2="7.1875" y2="-50" width="0.25" layer="1"/>
+<wire x1="7.1875" y1="-50" x2="8.96" y2="-50" width="0.25" layer="1"/>
 <wire x1="8.96" y1="-50" x2="10.19" y2="-48.77" width="0.25" layer="1"/>
-<via x="22.1875" y="-26.875" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="22.125" y="-27" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="14.5625" y="-33.3125" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="14.5625" y="-37.6875" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="21.975" y1="-26.85" x2="45.30702" y2="-3.51798" width="0.25" layer="16"/>
+<wire x1="21.975" y1="-26.85" x2="22.125" y2="-27" width="0.25" layer="16"/>
 </signal>
 <signal name="GPIO32">
 <contactref element="U1" pad="7"/>
 <contactref element="J6" pad="5"/>
-<wire x1="55.82" y1="-1.6" x2="46.25" y2="-11.17" width="0.25" layer="1"/>
+<wire x1="55.42" y1="-1.6" x2="55.42" y2="-2" width="0.25" layer="1"/>
+<wire x1="55.42" y1="-2" x2="46.25" y2="-11.17" width="0.25" layer="1"/>
 <wire x1="46.25" y1="-11.17" x2="46.25" y2="-12.375" width="0.25" layer="1"/>
 <wire x1="46.25" y1="-12.375" x2="45.875" y2="-12.75" width="0.25" layer="1"/>
 <wire x1="45.875" y1="-12.75" x2="45.75" y2="-12.875" width="0.2" layer="1"/>
 <wire x1="45.75" y1="-12.875" x2="43.8125" y2="-12.875" width="0.2" layer="1"/>
-<wire x1="43.8125" y1="-12.875" x2="42.75" y2="-12.875" width="0.25" layer="1"/>
-<wire x1="42.75" y1="-12.875" x2="31.8125" y2="-23.8125" width="0.25" layer="1"/>
-<wire x1="31.8125" y1="-23.8125" x2="29.125" y2="-26.5" width="0.25" layer="16"/>
-<wire x1="29.125" y1="-26.5" x2="29.125" y2="-27.6875" width="0.25" layer="16"/>
-<wire x1="29.125" y1="-27.6875" x2="22.1875" y2="-34.625" width="0.25" layer="16"/>
+<wire x1="43.8125" y1="-12.875" x2="42.15" y2="-12.875" width="0.25" layer="1"/>
+<wire x1="42.15" y1="-12.875" x2="31.5125" y2="-23.5125" width="0.25" layer="1"/>
+<wire x1="31.5125" y1="-23.5125" x2="28.825" y2="-26.2" width="0.25" layer="16"/>
+<wire x1="28.825" y1="-26.2" x2="28.825" y2="-27.9875" width="0.25" layer="16"/>
+<wire x1="28.825" y1="-27.9875" x2="22.1875" y2="-34.625" width="0.25" layer="16"/>
 <wire x1="22.1875" y1="-34.625" x2="22.0625" y2="-34.5" width="0.25" layer="1"/>
 <wire x1="22.0625" y1="-34.5" x2="18.1875" y2="-34.5" width="0.25" layer="1"/>
 <wire x1="18.1875" y1="-34.5" x2="17.8125" y2="-34.875" width="0.25" layer="1"/>
@@ -5353,8 +5982,80 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <wire x1="8.875" y1="-47.9375" x2="7.875" y2="-48.9375" width="0.25" layer="1"/>
 <wire x1="7.875" y1="-48.9375" x2="7.8175" y2="-48.9375" width="0.25" layer="1"/>
 <wire x1="7.8175" y1="-48.9375" x2="7.65" y2="-48.77" width="0.25" layer="1"/>
-<via x="31.8125" y="-23.8125" extent="1-16" drill="0.3" diameter="0.5"/>
+<via x="31.5125" y="-23.5125" extent="1-16" drill="0.3" diameter="0.5"/>
 <via x="22.1875" y="-34.625" extent="1-16" drill="0.3" diameter="0.5"/>
+</signal>
+<signal name="N$1">
+<contactref element="R32" pad="1"/>
+<contactref element="U4" pad="8"/>
+<wire x1="55.475" y1="-37.41" x2="55.475" y2="-38.1" width="0.25" layer="1"/>
+<wire x1="55.475" y1="-38.1" x2="55.8" y2="-38.425" width="0.25" layer="1"/>
+<wire x1="55.8" y1="-38.425" x2="55.8" y2="-39.2" width="0.25" layer="1"/>
+</signal>
+<signal name="N$2">
+<contactref element="R34" pad="1"/>
+<contactref element="U4" pad="11"/>
+<wire x1="55.475" y1="-33.6" x2="57.1625" y2="-33.6" width="0.25" layer="1"/>
+<wire x1="57.1625" y1="-33.6" x2="57.6875" y2="-34.125" width="0.25" layer="1"/>
+<wire x1="57.6875" y1="-34.125" x2="58.42" y2="-34.125" width="0.25" layer="1"/>
+</signal>
+<signal name="PWM_5V_3">
+<contactref element="R32" pad="2"/>
+<contactref element="J5" pad="3"/>
+<wire x1="55.8" y1="-40.8" x2="57.010667" y2="-40.8" width="0.254" layer="1"/>
+<wire x1="57.010667" y1="-40.8" x2="58.978" y2="-42.767333" width="0.254" layer="1"/>
+<wire x1="58.978" y1="-42.767333" x2="58.978" y2="-43.728" width="0.254" layer="1"/>
+<wire x1="58.978" y1="-43.728" x2="62.25" y2="-47" width="0.254" layer="1"/>
+</signal>
+<signal name="PWM_5V_4">
+<contactref element="R34" pad="2"/>
+<contactref element="J5" pad="5"/>
+<via x="61.5" y="-37.5625" extent="1-16" drill="0.3" diameter="0.5"/>
+<wire x1="58.42" y1="-35.725" x2="59.1625" y2="-35.725" width="0.25" layer="1"/>
+<wire x1="59.1625" y1="-35.725" x2="61" y2="-37.5625" width="0.25" layer="1"/>
+<wire x1="61" y1="-37.5625" x2="61.5" y2="-37.5625" width="0.25" layer="1"/>
+<wire x1="61.5" y1="-37.5625" x2="61.5625" y2="-37.5625" width="0.25" layer="16"/>
+<wire x1="61.5625" y1="-37.5625" x2="67.25" y2="-43.25" width="0.25" layer="16"/>
+<wire x1="67.25" y1="-43.25" x2="67.25" y2="-47" width="0.25" layer="16"/>
+</signal>
+<signal name="TACH_RAW_3">
+<contactref element="R35" pad="1"/>
+<contactref element="R36" pad="1"/>
+<contactref element="J5" pad="4"/>
+<wire x1="55.8" y1="-42" x2="55.0625" y2="-42" width="0.25" layer="1"/>
+<wire x1="55.0625" y1="-42" x2="54.9375" y2="-41.875" width="0.25" layer="1"/>
+<wire x1="54.9375" y1="-41.875" x2="54.9375" y2="-40.25" width="0.25" layer="1"/>
+<wire x1="54.9375" y1="-40.25" x2="55.1875" y2="-40" width="0.25" layer="1"/>
+<wire x1="55.1875" y1="-40" x2="61.375" y2="-40" width="0.25" layer="1"/>
+<wire x1="61.375" y1="-40" x2="62" y2="-39.375" width="0.25" layer="1"/>
+<wire x1="62" y1="-39.375" x2="62" y2="-37.875" width="0.25" layer="1"/>
+<wire x1="62" y1="-37.875" x2="62.5625" y2="-37.3125" width="0.25" layer="1"/>
+<wire x1="62.5625" y1="-37.3125" x2="62.5625" y2="-36.6875" width="0.25" layer="1"/>
+<wire x1="62.5625" y1="-36.6875" x2="62.475" y2="-36.6" width="0.25" layer="1"/>
+<wire x1="62.475" y1="-36.6" x2="61.8" y2="-36.6" width="0.25" layer="1"/>
+<wire x1="64.75" y1="-47" x2="60.625" y2="-42.875" width="0.25" layer="1"/>
+<wire x1="60.625" y1="-42.875" x2="59.9375" y2="-42.875" width="0.25" layer="1"/>
+<wire x1="59.9375" y1="-42.875" x2="59.5625" y2="-42.5" width="0.25" layer="1"/>
+<wire x1="59.5625" y1="-42.5" x2="59.5625" y2="-40.125" width="0.25" layer="1"/>
+<wire x1="59.5625" y1="-40.125" x2="59.5625" y2="-40" width="0.25" layer="1"/>
+</signal>
+<signal name="TACH_RAW_4">
+<contactref element="R37" pad="1"/>
+<contactref element="R38" pad="1"/>
+<contactref element="J5" pad="6"/>
+<wire x1="47.5" y1="-38.75" x2="47" y2="-38.25" width="0.25" layer="1"/>
+<wire x1="47" y1="-38.25" x2="47" y2="-37.5" width="0.25" layer="1"/>
+<wire x1="69.75" y1="-47" x2="68.5625" y2="-48.1875" width="0.25" layer="1"/>
+<wire x1="68.5625" y1="-48.1875" x2="61.75" y2="-48.1875" width="0.25" layer="1"/>
+<wire x1="61.75" y1="-48.1875" x2="60.9375" y2="-47.375" width="0.25" layer="1"/>
+<wire x1="60.9375" y1="-47.375" x2="60.9375" y2="-46.5" width="0.25" layer="1"/>
+<wire x1="60.9375" y1="-46.5" x2="58.125" y2="-43.6875" width="0.25" layer="1"/>
+<wire x1="58.125" y1="-43.6875" x2="57.3125" y2="-43.6875" width="0.25" layer="1"/>
+<wire x1="57.3125" y1="-43.6875" x2="56.4375" y2="-42.8125" width="0.25" layer="1"/>
+<wire x1="56.4375" y1="-42.8125" x2="54" y2="-42.8125" width="0.25" layer="1"/>
+<wire x1="54" y1="-42.8125" x2="49.9375" y2="-38.75" width="0.25" layer="1"/>
+<wire x1="49.9375" y1="-38.75" x2="47.5" y2="-38.75" width="0.25" layer="1"/>
+<wire x1="69.75" y1="-47" x2="69.75" y2="-43.345" width="0.254" layer="1"/>
 </signal>
 </signals>
 </board>
@@ -5364,8 +6065,8 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
 <view>{
  "board": {
   "center": [
-   8.928,
-   -44.376
+   52.79,
+   -30.074
   ],
   "hidden": [
    29,
@@ -5373,17 +6074,17 @@ Datasheet: http://www.infineon.com/dgdl/irf4905.pdf?fileId=5546d462533600a401535
    31,
    32
   ],
-  "zoom": 114.4755
+  "zoom": 27.8649
  },
  "current": "board",
  "schematic": {
   "center": [
-   253.267,
-   -153.262
+   250.398,
+   -151.557
   ],
   "hidden": [],
   "sheet": 1,
-  "zoom": 4.2998
+  "zoom": 5.1598
  }
 }</view>
 </pcbpa>
